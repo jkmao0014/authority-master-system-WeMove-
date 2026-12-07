@@ -1,0 +1,30 @@
+name: platform-tests
+on: [push, pull_request]
+jobs:
+  platform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: pip install -r requirements-dev.txt
+      - run: npm ci && python scripts/build_web.py
+      - run: node scripts/audit_points.cjs
+      - run: python -m playwright install --with-deps chromium
+      - name: Local services and automated checks
+        run: |
+          python scripts/start_local.py > /tmp/sim2real-services.log 2>&1 &
+          PLATFORM_PID=$!
+          trap 'kill "$PLATFORM_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:8000/api/v1/health >/dev/null; then break; fi
+            sleep 1
+          done
+          make test
+          make e2e
+          python scripts/verify_examples.py
+          PYTHONPATH=packages/python-sdk python scripts/sdk_block_center.py
+          PYTHONPATH=packages/python-sdk python scripts/sdk_kits.py

@@ -1,0 +1,10 @@
+{
+  "version": "physical-closed-reuse-task-p6-v1",
+  "workspace": {"cols": 9, "rows": 9, "layers": 2},
+  "inventory": {"1.glb": 10, "2.glb": 3, "3.glb": 5, "4.glb": 2, "5.glb": 3, "6.glb": 3, "7.glb": 5, "8.glb": 5, "9.glb": 2, "10.glb": 3, "11.glb": 1, "MK.glb": 1},
+  "maxFunctionalEntities": 10,
+  "maxVisits": 12,
+  "geometryBudgetPerSeed": 4000,
+  "candidateLimitPerSeed": 6,
+  "maxPhysicalCandidates": 24
+}

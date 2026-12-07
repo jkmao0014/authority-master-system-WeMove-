@@ -1,0 +1,16 @@
+FROM python:3.13-slim
+RUN apt-get update && apt-get install -y --no-install-recommends nodejs && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY requirements*.txt ./
+RUN pip install --no-cache-dir -r requirements-compose.txt
+COPY services /app/services
+COPY packages /app/packages
+COPY algorithms /app/algorithms
+COPY rule_packs /app/rule_packs
+COPY infra /app/infra
+COPY reference_data /app/reference_data
+COPY apps/web/public /app/apps/web/public
+ENV PYTHONPATH=/app/services/api:/app/packages/wemove-codes:/app
+ENV WEMOVE_DATA_DIR=/data
+EXPOSE 8000
+CMD ["sh", "-c", "python -m alembic -c infra/alembic.ini upgrade head && python -m uvicorn wemove.main:app --host 0.0.0.0 --port 8000"]

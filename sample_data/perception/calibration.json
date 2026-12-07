@@ -1,0 +1,18 @@
+{
+  "T_world_camera": null,
+  "calibration_id": "demo-calibration@1",
+  "depth_unit": "mm",
+  "frame_id": "camera_depth",
+  "intrinsics": {
+    "cx": 320.0,
+    "cy": 240.0,
+    "fx": 600.0,
+    "fy": 600.0,
+    "height": 480,
+    "width": 640
+  },
+  "note": "No calibrated camera-to-world transform is claimed. Predictions are fixture values, not reconstructed from these pixels.",
+  "point_cloud_unit": "m",
+  "real_execution_allowed": false,
+  "source": "synthetic_only"
+}

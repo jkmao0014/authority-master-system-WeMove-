@@ -1,0 +1,635 @@
+{
+  "source": "independent demonstration; not original editor.js compatibility",
+  "vectors": [
+    {
+      "block_ref": {
+        "definition_hash": "d0abc4f4438135cc3c15e09c3e47fb0ee340a21c643628454e0f707410c9adbf",
+        "geometry_code": "0190010100110000000188",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000000188",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "6b9fdaf090d73312c67397fcc8b7d5ebd814752e7fe6f78bac3918a2df677b64",
+        "geometry_code": "0190010100110000051598",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000051598",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 515
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "ab333d5ecf7cccbf147426a2029018aeb8242cace70bc2b1e4340c52fd85e7e1",
+        "geometry_code": "0190010100110000102911",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000102911",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1029
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "d2a02e7027e3aa6f2ff1db325001a1762131259b2a47d3e9844966c9c8ce90f0",
+        "geometry_code": "0190010100110000154321",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000154321",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1543
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "3137fdfc4465e28f5a71aa7db9fb97c01d38b55f2fe18806d2f26b4c314feee0",
+        "geometry_code": "0190010100110000103105",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000103105",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1031
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "b326174f013c06c9c303697bdf4009b8a04c8f390137bd2a6f7687a9fd9327eb",
+        "geometry_code": "0190010100110000128616",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000128616",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1286
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "2a0664c84f2fec214c0f7f00a6aa9b145ff29ad13af0371055ee8c8395356234",
+        "geometry_code": "0190010100110000205731",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000205731",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 2057
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "867fbae5dcc907c29f5d299555d9e009613ba3064a771c1aaad765790bb959de",
+        "geometry_code": "0190010100110000257141",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000257141",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 2571
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "d1353bcc1cf21bfcc8e96ebcd4296dad916bee444342df1af67473b9b78902ef",
+        "geometry_code": "0190010100110000000382",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000000382",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 3
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "b8522ac0082abd9ded8a66ecdbd9befd5189e3903234fdc5087e94134be11827",
+        "geometry_code": "0190010100110000025893",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010100110000025893",
+      "spec": {
+        "body_kind": "full",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 258
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "a75a748624e4ad3ab776ecc7ffdc2c26bdb0502b073e62138b218175ee1b70e8",
+        "geometry_code": "0190010110110000000173",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000000173",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "8507141c435991df66486dc0e3bd7bd747825ecf455675fa7c8ce47e35f192d6",
+        "geometry_code": "0190010110110000051583",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000051583",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 515
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "931d9bfa86c5e20f3c385f597872a7878f23a1d91a0f3bb6defc958c0ddf6fd2",
+        "geometry_code": "0190010110110000102993",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000102993",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1029
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "15021ab4d18309727b7404eb4c15758ff303e2b0f460a19d25ca075c0cde940d",
+        "geometry_code": "0190010110110000154306",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000154306",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1543
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "55e8cc5d0330d0080c528af96eaf9d20410b0bc2aad1bca9f67717bd23b865c2",
+        "geometry_code": "0190010110110000103187",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000103187",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1031
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "384f106a5ceda1759078d8141b8fe69b786a1a6122a9abd009bd4e2ff2149b06",
+        "geometry_code": "0190010110110000128698",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000128698",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1286
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "54b52e6b267cf288307fd57f11c64698d17dd0e9d6c4dce7ea07fb488381d9e4",
+        "geometry_code": "0190010110110000205716",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000205716",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 2057
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "4a12a12f4c27d1097ba461d16c7be36c621643d3b6ce49f5f941648a4622f2c7",
+        "geometry_code": "0190010110110000257126",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000257126",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 2571
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "0d5d31a3269906c13189d737e7ccb9d3137d4dc7dbf2363e216cbafb36baa732",
+        "geometry_code": "0190010110110000000367",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000000367",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 3
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "4ffd14d5e9cbcf60d48164a9d7fdd61596f83d17781b4d960dd6149affb4be2d",
+        "geometry_code": "0190010110110000025878",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010110110000025878",
+      "spec": {
+        "body_kind": "three_quarter",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 258
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "538a545de22fa4c49a451145dd5e44b3860099b205d14f643031f4c1bcac0553",
+        "geometry_code": "0190010120110000000158",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000000158",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "23f3882a4f860bc106f115539b35c040c9609af2a703f2cac762e24a1e4890e7",
+        "geometry_code": "0190010120110000051568",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000051568",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 515
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "0d7b8f2bc8a4a0e01feb219c06be188a0ffe9e5f2ceb4fc07cf58f8475405fd6",
+        "geometry_code": "0190010120110000102978",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000102978",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1029
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "eb132af4d72f08dee617541ece4e0fcff741b659680cbeb8cb0363b579855754",
+        "geometry_code": "0190010120110000154388",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000154388",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1543
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "4842de5049af9cbb958b74a400ca794a20388727cbd6e32877819eafe7a5e28c",
+        "geometry_code": "0190010120110000103172",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000103172",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1031
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "f30b931ddfcbaf0e3f50ee68042d1fc561b7a243ca03bc035b98698e3d7e5a76",
+        "geometry_code": "0190010120110000128683",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000128683",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 1286
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "b4d7e6444f38f573168381fa7c0b64c3874419151476d1f7aa77763ded241f19",
+        "geometry_code": "0190010120110000205798",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000205798",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 2057
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "260bcfc0c188e533c244c23ebcd24aacd74f9f99051e1828d13c3f79dfcac644",
+        "geometry_code": "0190010120110000257111",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000257111",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 2571
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "ddc05b64dab722342ab56abe0102403f4926647529cf3501d22c28d3f4eed959",
+        "geometry_code": "0190010120110000000352",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000000352",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 3
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    },
+    {
+      "block_ref": {
+        "definition_hash": "6b4ef01ba018288f58dd15954a2d45c46c63ca14b6060f7a8076e3b535889f63",
+        "geometry_code": "0190010120110000025863",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "geometry_code": "0190010120110000025863",
+      "spec": {
+        "body_kind": "half",
+        "features": [
+          {
+            "kind": "point_pair",
+            "profile_id": "000",
+            "value": 258
+          }
+        ],
+        "rule_pack_id": "900101",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6",
+        "schema_version": "block-spec@1"
+      }
+    }
+  ]
+}

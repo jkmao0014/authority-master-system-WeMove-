@@ -1,0 +1,209 @@
+{
+  "schema_version": "wemove-track-scheme@1",
+  "scheme_id": "",
+  "name": "三层阶梯与十字终点",
+  "category": "multilevel",
+  "revision": 1,
+  "world_frame": "world",
+  "unit": "m",
+  "definitions": {
+    "base/base": {
+      "kind": "catalog",
+      "model_id": "base/base",
+      "model_sha256": "03751c426dd0fc7acb2ad5e1912d7fc4fdd9e7e09ea486ea414c2991d69def86"
+    },
+    "edited/2": {
+      "kind": "catalog",
+      "model_id": "edited/2",
+      "model_sha256": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3"
+    },
+    "edited/31": {
+      "kind": "catalog",
+      "model_id": "edited/31",
+      "model_sha256": "f96f678fff4e2afd263d5ac4ddee6370dfb9b69fe78b13b33862998a2628557d"
+    }
+  },
+  "instances": [
+    {
+      "id": "support-a1",
+      "definition_ref": "base/base",
+      "position_m": [
+        -0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "support-a2",
+      "definition_ref": "base/base",
+      "position_m": [
+        -0.048,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "support-b1",
+      "definition_ref": "base/base",
+      "position_m": [
+        0,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drop1",
+      "definition_ref": "edited/2",
+      "position_m": [
+        -0.048,
+        0,
+        0.12
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drop2",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drop3",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "extension",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0.096,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "destination",
+      "definition_ref": "edited/31",
+      "position_m": [
+        0.144,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "build_order": [
+    "support-a1",
+    "support-a2",
+    "support-b1",
+    "drop1",
+    "drop2",
+    "drop3",
+    "extension",
+    "destination"
+  ],
+  "start": {
+    "instance_id": "drop1",
+    "port_id": "x-:2"
+  },
+  "finish": {
+    "instance_id": "destination",
+    "port_id": "x+:1"
+  },
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.28,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "connections": [
+    {
+      "source": {
+        "instance_id": "extension",
+        "port_id": "x-:1"
+      },
+      "target": {
+        "instance_id": "drop3",
+        "port_id": "x+:1"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "extension",
+        "port_id": "x-:2"
+      },
+      "target": {
+        "instance_id": "drop3",
+        "port_id": "x+:2"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "destination",
+        "port_id": "x-:2"
+      },
+      "target": {
+        "instance_id": "extension",
+        "port_id": "x+:2"
+      },
+      "distance_m": 0
+    }
+  ],
+  "description": "阶梯连接直轨和十字积木，滚珠从顶部槽滚入下行孔道，经侧孔继续下落。",
+  "example_id": "cascade-cross"
+}

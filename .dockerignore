@@ -1,0 +1,11 @@
+.git
+.env
+.venv
+.venv-gnn
+algorithms/track_gnn/.venv-p98
+node_modules
+.local-data
+**/__pycache__
+.pytest_cache
+wemove-demo.html
+docs/test-results

@@ -1,0 +1,10 @@
+{
+  "schema_version": "block-kit-file@1",
+  "name": "标准类型 04",
+  "data": {
+    "schema_version": "block-kit@1",
+    "capacity": 16,
+    "description": "16 块标准套装，按实际装箱清单配置积木及数量。",
+    "items": []
+  }
+}

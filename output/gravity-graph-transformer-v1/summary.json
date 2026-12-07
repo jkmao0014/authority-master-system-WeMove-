@@ -1,0 +1,660 @@
+{
+  "protocol": {
+    "architecture": "gcn",
+    "seed": 27,
+    "classWeight": 3.1800766283524906,
+    "epochs": 50,
+    "rankingWeight": 0,
+    "trainActions": 6238,
+    "dataDirectory": "gravity-catch-pruning-expanded-v1",
+    "dataSha256": {
+      "train": "0c2789b74312764b7bd099264a2466c5d2b41c9e71a2df20f49ae601dcf2a2a4",
+      "validation": "0cb49e9f305ed5cd0842e5e0d954978646342c1edebedbb5a9a045e5589b3e03",
+      "test": "95181e5006594236b73f00bc272b1229a55a72f82787daab467ed65ed297d7c0"
+    },
+    "trainingCodeSha256": "c294104d752beef7ffec45f78e1557a63f5f12e2398e3fb00b2432cdb5f026c2"
+  },
+  "splitAudit": {
+    "train": {
+      "groups": 4044,
+      "labels": 6238,
+      "groupsWithParentKeys": 3149,
+      "matchingTrainingParentKeys": 3149,
+      "matchingTrainingGraphs": 4044
+    },
+    "validation": {
+      "groups": 121,
+      "labels": 155,
+      "groupsWithParentKeys": 121,
+      "matchingTrainingParentKeys": 0,
+      "matchingTrainingGraphs": 0
+    },
+    "test": {
+      "groups": 123,
+      "labels": 202,
+      "groupsWithParentKeys": 123,
+      "matchingTrainingParentKeys": 8,
+      "matchingTrainingGraphs": 0
+    }
+  },
+  "training": {
+    "gcn": {
+      "trainingSeed": 27,
+      "parameters": 26669,
+      "bestEpoch": 11,
+      "metrics": {
+        "train": {
+          "loss": 0.4982984592832249,
+          "balancedAccuracy": 0.8360590648039821,
+          "successTimeMAE_s": 0.151954289419201,
+          "observedPairAccuracy": 0.69781438074121,
+          "observedPairs": 3157,
+          "observedActions": 5465
+        },
+        "validation": {
+          "loss": 1.1805564935880999,
+          "balancedAccuracy": 0.7328696013289037,
+          "successTimeMAE_s": 0.14959577682406405,
+          "observedPairAccuracy": 0.7333333333333333,
+          "observedPairs": 30,
+          "observedActions": 155
+        },
+        "test": {
+          "loss": 1.2470261830139935,
+          "balancedAccuracy": 0.7285897435897436,
+          "successTimeMAE_s": 0.15734986846263593,
+          "observedPairAccuracy": 0.7017543859649122,
+          "observedPairs": 57,
+          "observedActions": 202
+        }
+      },
+      "checkpointSha256": "5b9d0c9168d1a3159310f89c01eee970d40b1825c7691443794009b078ff0eb4"
+    },
+    "graph-transformer": {
+      "trainingSeed": 27,
+      "parameters": 26455,
+      "bestEpoch": 4,
+      "metrics": {
+        "train": {
+          "loss": 0.46520062765627834,
+          "balancedAccuracy": 0.8291549689892352,
+          "successTimeMAE_s": 0.16864967352544744,
+          "observedPairAccuracy": 0.7643332277478619,
+          "observedPairs": 3157,
+          "observedActions": 5465
+        },
+        "validation": {
+          "loss": 1.1469324852439984,
+          "balancedAccuracy": 0.7508305647840532,
+          "successTimeMAE_s": 0.16438929055088253,
+          "observedPairAccuracy": 0.8,
+          "observedPairs": 30,
+          "observedActions": 155
+        },
+        "test": {
+          "loss": 1.6318978220830118,
+          "balancedAccuracy": 0.6919230769230769,
+          "successTimeMAE_s": 0.14098988840213184,
+          "observedPairAccuracy": 0.7543859649122807,
+          "observedPairs": 57,
+          "observedActions": 202
+        }
+      },
+      "checkpointSha256": "2cac56ccb03fd4827e2ffc0a8341f5ccd58a945988d3cfdff3e5856e3a0c9472"
+    }
+  },
+  "cases": [
+    {
+      "stock": "随机01",
+      "inventory": {
+        "1.glb": 1,
+        "2.glb": 1,
+        "3.glb": 1,
+        "4.glb": 1,
+        "5.glb": 1,
+        "6.glb": 1,
+        "7.glb": 1,
+        "8.glb": 2,
+        "9.glb": 2,
+        "10.glb": 1,
+        "11.glb": 1,
+        "12.glb": 2,
+        "MK.glb": 1
+      },
+      "trainingGraphsWithInventory": 20,
+      "byModel": {
+        "gcn": {
+          "byLayer": {
+            "2": {
+              "trials": 71,
+              "passes": 35,
+              "maxPieces": 12,
+              "best": {
+                "candidateId": "gravity-zero-88cfa23e3949ba3fab2d494f",
+                "totalEntities": 12,
+                "functionalEntities": 11,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.575,
+                  "captureTime_s": 1.575
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 25,
+              "maxPieces": 10,
+              "best": {
+                "candidateId": "gravity-gcn-fa1c12e6e14a801229492780",
+                "totalEntities": 10,
+                "functionalEntities": 7,
+                "supportEntities": 3,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.0333333333333334,
+                  "captureTime_s": 1.0333333333333334
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 20,
+            "graphs": 120,
+            "choices": 4074,
+            "maxNodes": 143,
+            "ipcMs": 403.8242999999784
+          }
+        },
+        "graph-transformer": {
+          "byLayer": {
+            "2": {
+              "trials": 72,
+              "passes": 42,
+              "maxPieces": 13,
+              "best": {
+                "candidateId": "gravity-zero-2b00cd29af11f798e5cd37b4",
+                "totalEntities": 10,
+                "functionalEntities": 9,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.7916666666666667,
+                  "captureTime_s": 1.7916666666666667
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 22,
+              "maxPieces": 10,
+              "best": {
+                "candidateId": "gravity-gcn-2f14f71bfdca18e65fdd36bd",
+                "totalEntities": 10,
+                "functionalEntities": 7,
+                "supportEntities": 3,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.025,
+                  "captureTime_s": 1.025
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 21,
+            "graphs": 125,
+            "choices": 3690,
+            "maxNodes": 143,
+            "ipcMs": 295.5883999999969
+          }
+        }
+      }
+    },
+    {
+      "stock": "随机05",
+      "inventory": {
+        "1.glb": 1,
+        "2.glb": 1,
+        "3.glb": 2,
+        "4.glb": 1,
+        "5.glb": 1,
+        "6.glb": 1,
+        "7.glb": 2,
+        "8.glb": 1,
+        "9.glb": 1,
+        "10.glb": 2,
+        "11.glb": 1,
+        "12.glb": 1,
+        "MK.glb": 1
+      },
+      "trainingGraphsWithInventory": 3,
+      "byModel": {
+        "gcn": {
+          "byLayer": {
+            "2": {
+              "trials": 72,
+              "passes": 37,
+              "maxPieces": 14,
+              "best": {
+                "candidateId": "gravity-zero-9e9b5cae37b729e9c0dd1451",
+                "totalEntities": 14,
+                "functionalEntities": 13,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.7958333333333334,
+                  "captureTime_s": 1.7958333333333334
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 25,
+              "maxPieces": 10,
+              "best": {
+                "candidateId": "gravity-gcn-c29e056805d246a626b6a9c6",
+                "totalEntities": 9,
+                "functionalEntities": 6,
+                "supportEntities": 3,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.4416666666666667,
+                  "captureTime_s": 1.4416666666666667
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 21,
+            "graphs": 122,
+            "choices": 3243,
+            "maxNodes": 139,
+            "ipcMs": 347.28830000002927
+          }
+        },
+        "graph-transformer": {
+          "byLayer": {
+            "2": {
+              "trials": 70,
+              "passes": 37,
+              "maxPieces": 12,
+              "best": {
+                "candidateId": "gravity-zero-de553dd6029168d01f952d92",
+                "totalEntities": 12,
+                "functionalEntities": 11,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.4458333333333333,
+                  "captureTime_s": 1.4458333333333333
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 20,
+              "maxPieces": 14,
+              "best": {
+                "candidateId": "gravity-gcn-0cd2b0090baaf8a4bf04c1ac",
+                "totalEntities": 14,
+                "functionalEntities": 10,
+                "supportEntities": 4,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.1875,
+                  "captureTime_s": 1.1875
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 20,
+            "graphs": 109,
+            "choices": 1805,
+            "maxNodes": 107,
+            "ipcMs": 188.41879999999946
+          }
+        }
+      }
+    },
+    {
+      "stock": "10-10-10",
+      "inventory": {
+        "1.glb": 1,
+        "2.glb": 1,
+        "3.glb": 1,
+        "4.glb": 1,
+        "5.glb": 1,
+        "6.glb": 1,
+        "7.glb": 1,
+        "8.glb": 1,
+        "9.glb": 1,
+        "10.glb": 4,
+        "11.glb": 1,
+        "12.glb": 1,
+        "MK.glb": 1
+      },
+      "trainingGraphsWithInventory": 0,
+      "byModel": {
+        "gcn": {
+          "byLayer": {
+            "2": {
+              "trials": 72,
+              "passes": 39,
+              "maxPieces": 13,
+              "best": {
+                "candidateId": "gravity-zero-73d4aaaaf50bd3bb797cfcd9",
+                "totalEntities": 13,
+                "functionalEntities": 12,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.5666666666666667,
+                  "captureTime_s": 1.5666666666666667
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 18,
+              "maxPieces": 10,
+              "best": {
+                "candidateId": "gravity-gcn-c29e056805d246a626b6a9c6",
+                "totalEntities": 9,
+                "functionalEntities": 6,
+                "supportEntities": 3,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.4416666666666667,
+                  "captureTime_s": 1.4416666666666667
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 21,
+            "graphs": 125,
+            "choices": 2483,
+            "maxNodes": 115,
+            "ipcMs": 297.6209000000963
+          }
+        },
+        "graph-transformer": {
+          "byLayer": {
+            "2": {
+              "trials": 72,
+              "passes": 48,
+              "maxPieces": 14,
+              "best": {
+                "candidateId": "gravity-zero-b10741ba139d413220fe049a",
+                "totalEntities": 14,
+                "functionalEntities": 13,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 2.0833333333333335,
+                  "captureTime_s": 2.0833333333333335
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 32,
+              "maxPieces": 14,
+              "best": {
+                "candidateId": "gravity-gcn-20b6fed01b2fcff41f84c2c5",
+                "totalEntities": 14,
+                "functionalEntities": 10,
+                "supportEntities": 4,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.1541666666666666,
+                  "captureTime_s": 1.1541666666666666
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 21,
+            "graphs": 118,
+            "choices": 1805,
+            "maxNodes": 83,
+            "ipcMs": 197.11009999999078
+          }
+        }
+      }
+    },
+    {
+      "stock": "10-11-11",
+      "inventory": {
+        "1.glb": 1,
+        "2.glb": 1,
+        "3.glb": 1,
+        "4.glb": 1,
+        "5.glb": 1,
+        "6.glb": 1,
+        "7.glb": 1,
+        "8.glb": 1,
+        "9.glb": 1,
+        "10.glb": 2,
+        "11.glb": 3,
+        "12.glb": 1,
+        "MK.glb": 1
+      },
+      "trainingGraphsWithInventory": 0,
+      "byModel": {
+        "gcn": {
+          "byLayer": {
+            "2": {
+              "trials": 72,
+              "passes": 40,
+              "maxPieces": 14,
+              "best": {
+                "candidateId": "gravity-zero-61e0664d2e28be1c9e46a467",
+                "totalEntities": 14,
+                "functionalEntities": 13,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.7916666666666667,
+                  "captureTime_s": 1.7916666666666667
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 15,
+              "maxPieces": 10,
+              "best": {
+                "candidateId": "gravity-gcn-c993ccb2d22cd28e8b7bf92f",
+                "totalEntities": 10,
+                "functionalEntities": 7,
+                "supportEntities": 3,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 0.8333333333333334,
+                  "captureTime_s": 0.8333333333333334
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 21,
+            "graphs": 125,
+            "choices": 3634,
+            "maxNodes": 115,
+            "ipcMs": 392.71489999996265
+          }
+        },
+        "graph-transformer": {
+          "byLayer": {
+            "2": {
+              "trials": 70,
+              "passes": 37,
+              "maxPieces": 12,
+              "best": {
+                "candidateId": "gravity-zero-81b9ba948ea9864cb84ef8fa",
+                "totalEntities": 12,
+                "functionalEntities": 11,
+                "supportEntities": 1,
+                "layers": 2,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.25,
+                  "captureTime_s": 1.25
+                }
+              }
+            },
+            "3": {
+              "trials": 72,
+              "passes": 18,
+              "maxPieces": 10,
+              "best": {
+                "candidateId": "gravity-gcn-443c76279bccf1c6bcd42502",
+                "totalEntities": 10,
+                "functionalEntities": 7,
+                "supportEntities": 3,
+                "layers": 3,
+                "label": {
+                  "status": "success",
+                  "reason": "ordered-zero-release-to-MK",
+                  "classificationMask": true,
+                  "captureLabel": 1,
+                  "timeRegressionMask": true,
+                  "successfulEffectiveMotionTime_s": 1.0833333333333333,
+                  "captureTime_s": 1.0833333333333333
+                }
+              }
+            }
+          },
+          "scoring": {
+            "requests": 20,
+            "graphs": 117,
+            "choices": 3463,
+            "maxNodes": 115,
+            "ipcMs": 251.9595000000263
+          }
+        }
+      }
+    }
+  ],
+  "pairedBestTime": {
+    "gcn": 5,
+    "graph-transformer": 3,
+    "tied": 0
+  },
+  "pairedMaxPiecesInReplay": {
+    "gcn": 2,
+    "graph-transformer": 4,
+    "tied": 2
+  },
+  "overall": {
+    "gcn": {
+      "casesWithPass": 8,
+      "meanBestSuccessfulTime_s": 1.4348958333333333,
+      "trials": 575,
+      "passes": 234
+    },
+    "graph-transformer": {
+      "casesWithPass": 8,
+      "meanBestSuccessfulTime_s": 1.3776041666666667,
+      "trials": 572,
+      "passes": 256
+    }
+  },
+  "unseenInventory": {
+    "gcn": {
+      "casesWithPass": 4,
+      "meanBestSuccessfulTime_s": 1.4083333333333334,
+      "trials": 288,
+      "passes": 112
+    },
+    "graph-transformer": {
+      "casesWithPass": 4,
+      "meanBestSuccessfulTime_s": 1.3927083333333332,
+      "trials": 286,
+      "passes": 135
+    }
+  },
+  "platformGcnReferenceVerification": {
+    "identicalParameters": true,
+    "retrainedSha256": "5b9d0c9168d1a3159310f89c01eee970d40b1825c7691443794009b078ff0eb4",
+    "platformSha256": "e93fb2dd53621c560cddca9d5fec35883ae1a1a8cc981cecc6f444cebdcbd9df",
+    "tensorCount": 9
+  }
+}

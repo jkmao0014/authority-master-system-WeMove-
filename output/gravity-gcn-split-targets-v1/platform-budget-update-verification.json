@@ -1,0 +1,50 @@
+{
+  "mode": "Platform GNN request handlers, no loopback network",
+  "modelId": "rendered-kit16-gravity-gcn-6238-v1",
+  "checkpointSha256": "e93fb2dd53621c560cddca9d5fec35883ae1a1a8cc981cecc6f444cebdcbd9df",
+  "physicsRevision": "e3383b87e69405be8638c5b579d5bcbf930717566c9f1428e2b2e85f02bb7e80",
+  "filesVerified": 2006,
+  "trainingIndexExists": true,
+  "runs": [
+    {
+      "stock": 1,
+      "completionVersion": "zero-release-two-three-layer-gcn-upright-source-v7",
+      "searchSimulations": 143,
+      "measured": [
+        {
+          "layer": 2,
+          "time_s": 1.575,
+          "blocks": 12,
+          "searchSimulations": 71
+        },
+        {
+          "layer": 3,
+          "time_s": 1.0333333333333334,
+          "blocks": 10,
+          "searchSimulations": 72
+        }
+      ],
+      "schemeInstances": 12
+    },
+    {
+      "stock": 5,
+      "completionVersion": "zero-release-two-three-layer-gcn-upright-source-v7",
+      "searchSimulations": 144,
+      "measured": [
+        {
+          "layer": 2,
+          "time_s": 1.7958333333333334,
+          "blocks": 14,
+          "searchSimulations": 72
+        },
+        {
+          "layer": 3,
+          "time_s": 1.4416666666666667,
+          "blocks": 9,
+          "searchSimulations": 72
+        }
+      ],
+      "schemeInstances": 14
+    }
+  ]
+}

@@ -1,0 +1,1425 @@
+{
+  "schema_version": "wemove-rendered-catalog@1",
+  "models": [
+    {
+      "id": "rendered/1",
+      "name": "1",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-1.bin",
+      "model_url": "catalog/rendered-1.glb",
+      "thumbnail": "catalog/rendered-1.png",
+      "source_path": "assets/models/rendered/1.glb",
+      "sha256": "4e915314445f487eaf3f55a743daa51cb0b89d959df7aefd604d956693740091",
+      "mesh_sha256": "c07dfcab1dd518f26ac821f7d890395cc8d39faff65a2e7643152930ea219ad6",
+      "dimensions_m": [
+        0.048,
+        0.04800002,
+        0.04800002
+      ],
+      "source_center_mm": [
+        0,
+        -0.00000809,
+        0
+      ],
+      "vertices": 36,
+      "ports": [],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/10",
+      "name": "10",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-10.bin",
+      "model_url": "catalog/rendered-10.glb",
+      "thumbnail": "catalog/rendered-10.png",
+      "source_path": "assets/models/rendered/10.glb",
+      "sha256": "b19fe58b5c6809aa8be7adae08d731d886224d645176e3e713d5512b96c425f1",
+      "mesh_sha256": "13179e4bcdbbad8d5846729e3ddf473c4e7999ce04e2be88f7acf1d54ce33976",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 8298,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/11",
+      "name": "11",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-11.bin",
+      "model_url": "catalog/rendered-11.glb",
+      "thumbnail": "catalog/rendered-11.png",
+      "source_path": "assets/models/rendered/11.glb",
+      "sha256": "754233e79d49466b29eb7643c8968733b7e7ea6260f507fa81aebdf1b0f0dd11",
+      "mesh_sha256": "d475e5020682b10d16d858f0eee42e768ba5f55f6838597b61eb1f87d98dd46a",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 7476,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.012806,
+          "component": 1
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/12",
+      "name": "12",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-12.bin",
+      "model_url": "catalog/rendered-12.glb",
+      "thumbnail": "catalog/rendered-12.png",
+      "source_path": "assets/models/rendered/12.glb",
+      "sha256": "04df58f894444ea8358f7105fe09e851bed7901f267504a9997d23f611e2ac1a",
+      "mesh_sha256": "004063cd4877ede889105dce5a379bcffbb4c758bd40da4338bdc7ffcae32506",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 8760,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.012806,
+          "component": 1
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/2",
+      "name": "2",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-2.bin",
+      "model_url": "catalog/rendered-2.glb",
+      "thumbnail": "catalog/rendered-2.png",
+      "source_path": "assets/models/rendered/2.glb",
+      "sha256": "6bd9fddd5cccfe1f587b39f0c9f933cc08ba3c2448335e82c824647b57729c2c",
+      "mesh_sha256": "359ec7ec146c9d9cf2b260880826794ce006d4718894e46d2813d7f1d69d8e37",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 696,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x-:2",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/3",
+      "name": "3",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-3.bin",
+      "model_url": "catalog/rendered-3.glb",
+      "thumbnail": "catalog/rendered-3.png",
+      "source_path": "assets/models/rendered/3.glb",
+      "sha256": "edfde36b9dc7ae7b37f218b73ffcb71f581bf920fd84486837ee1c00e3025a6c",
+      "mesh_sha256": "92431e4cbe9cde8975f05955269451be3bcf9b23e4ca6ff1286e73914da1e85f",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 696,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            -0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            -0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 3
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y+:2",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 3
+        },
+        {
+          "id": "z-:1",
+          "position_m": [
+            0,
+            0,
+            -0.024
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 3
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/4",
+      "name": "4",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-4.bin",
+      "model_url": "catalog/rendered-4.glb",
+      "thumbnail": "catalog/rendered-4.png",
+      "source_path": "assets/models/rendered/4.glb",
+      "sha256": "da8f55e932496594d8b99bcbd9fe0fba6276bdbe96c4494e5bacc21b046eda89",
+      "mesh_sha256": "a81786e5f9e065f73da0e8dabea22d3c546531105f3fc649d2a2e02146d81135",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 1206,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x-:2",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/5",
+      "name": "5",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-5.bin",
+      "model_url": "catalog/rendered-5.glb",
+      "thumbnail": "catalog/rendered-5.png",
+      "source_path": "assets/models/rendered/5.glb",
+      "sha256": "3643e3819195606fdee951d17159f4aa70b48820465b5ecb15cfc9cc9c8af1a4",
+      "mesh_sha256": "459aad780e096795039bd87cbad10ea7932000f8b2a1a4f6d93d70ba49934c8c",
+      "dimensions_m": [
+        0.04800002,
+        0.04800002,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 4290,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.02400001,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.02400001,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.02400001,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.02400001,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            -0.02200001,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/6",
+      "name": "6",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-6.bin",
+      "model_url": "catalog/rendered-6.glb",
+      "thumbnail": "catalog/rendered-6.png",
+      "source_path": "assets/models/rendered/6.glb",
+      "sha256": "fbf173ed1ab619c76d0f4d1b1377607842580088fd16a2406049d297c9277047",
+      "mesh_sha256": "abc86f065267d5ba82726eddf91fbc8665814ded9f16a333021b63dab9da47a6",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 4290,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0.022,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/7",
+      "name": "7",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-7.bin",
+      "model_url": "catalog/rendered-7.glb",
+      "thumbnail": "catalog/rendered-7.png",
+      "source_path": "assets/models/rendered/7.glb",
+      "sha256": "cd0741ebeca3715318fca92a6872e6f7c150aaa00facf73802786254026e0a3b",
+      "mesh_sha256": "f5e8bc55269f06dbdb091ac6e3ef73784f847332f396da54c9591e3ff09c51d3",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 11964,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            -0.022,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/8",
+      "name": "8",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-8.bin",
+      "model_url": "catalog/rendered-8.glb",
+      "thumbnail": "catalog/rendered-8.png",
+      "source_path": "assets/models/rendered/8.glb",
+      "sha256": "ee71f2c6a7964bfb5da68c68c6986c186d6c1572809cfdb25c95389c39a0d71c",
+      "mesh_sha256": "e21e083df413e43ad1d50ce7d80d6faf8bdb515e658c3ea1874a2f843e723121",
+      "dimensions_m": [
+        0.04800001,
+        0.04800001,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 12030,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            -0.022,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/9",
+      "name": "9",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-9.bin",
+      "model_url": "catalog/rendered-9.glb",
+      "thumbnail": "catalog/rendered-9.png",
+      "source_path": "assets/models/rendered/9.glb",
+      "sha256": "c857e802b679b01b5647109bddc58e9d1840d1764823e6a40fb55a3100045e2b",
+      "mesh_sha256": "669867e0d553cbc7efca76522c9b17d6e3725efa357b3d5fa7c72d9ab38a811f",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 8418,
+      "ports": [
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.01,
+          "component": 2
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    },
+    {
+      "id": "rendered/MK",
+      "name": "MK",
+      "family": "rendered",
+      "mesh_url": "catalog/rendered-MK.bin",
+      "model_url": "catalog/rendered-MK.glb",
+      "thumbnail": "catalog/rendered-MK.png",
+      "source_path": "assets/models/rendered/MK.glb",
+      "sha256": "d42107d1e4ea9db0facc72a7088337391bc2f29ae9207f8ec06fdfdca0b22643",
+      "mesh_sha256": "6d281a74b67b6a6a37a425ec383fafcda0c4c00d250f3660564fe13f2a0251d1",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "vertices": 1368,
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "clearance_m": 0.01,
+          "component": 1
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "clearance_m": 0.019799,
+          "component": 1
+        }
+      ],
+      "route_check": {
+        "method": "mesh-parity-voxel-clearance@1",
+        "pitch_m": 0.002,
+        "reference_ball_radius_m": 0.006,
+        "precision": "broadphase",
+        "watertight": false
+      },
+      "encoding": null
+    }
+  ]
+}

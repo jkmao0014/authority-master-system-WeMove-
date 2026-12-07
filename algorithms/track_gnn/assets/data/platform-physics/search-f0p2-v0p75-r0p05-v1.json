@@ -1,0 +1,12 @@
+{
+  "schema_version": "platform-simulation-profile@1",
+  "id": "search-f0p2-v0p75-r0p05-v1",
+  "gravity_mps2": -9.81,
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.75,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "qualification": "development-not-final-training"
+}

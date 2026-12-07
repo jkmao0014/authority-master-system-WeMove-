@@ -1,0 +1,10 @@
+.env
+.venv/
+.venv-gnn/
+node_modules/
+.local-data/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+algorithms/track_gnn/.venv-p98/

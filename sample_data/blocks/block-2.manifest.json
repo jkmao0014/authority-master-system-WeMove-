@@ -1,0 +1,78 @@
+{
+  "block_ref": {
+    "definition_hash": "3137fdfc4465e28f5a71aa7db9fb97c01d38b55f2fe18806d2f26b4c314feee0",
+    "geometry_code": "0190010100110000103105",
+    "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+  },
+  "bounds": {
+    "max": [
+      0.03,
+      0.03,
+      0.03
+    ],
+    "min": [
+      -0.03,
+      -0.03,
+      -0.03
+    ]
+  },
+  "cache_hit": false,
+  "canonical_frame": "block_local",
+  "checks": {
+    "csg_subtraction": "passed",
+    "finite_mesh": "passed",
+    "manufacturability": "not_run",
+    "marble_dynamics": "not_run",
+    "ports": "passed",
+    "robot_reachability": "not_run",
+    "syntax": "passed"
+  },
+  "definition_hash": "3137fdfc4465e28f5a71aa7db9fb97c01d38b55f2fe18806d2f26b4c314feee0",
+  "execution_scope": "demo_only",
+  "generator_version": "wemove-sdf@1.0.0",
+  "geometry_cache_key": "295edea9fa5bab389312fa79ba0b09f72dc2d2bc873596725cfcc70332adbd8e",
+  "model_url": "/models/295edea9fa5bab389312fa79ba0b09f72dc2d2bc873596725cfcc70332adbd8e.glb",
+  "output_profile": "preview",
+  "ports": [
+    {
+      "face_id": "y+",
+      "point_index": 4,
+      "port_id": "pair-000-1031:4",
+      "position_m": [
+        -0.03,
+        0,
+        0.03
+      ],
+      "radius_m": 0.007,
+      "tangent": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "face_id": "y+",
+      "point_index": 7,
+      "port_id": "pair-000-1031:7",
+      "position_m": [
+        0,
+        -0.03,
+        0.03
+      ],
+      "radius_m": 0.007,
+      "tangent": [
+        0,
+        -1,
+        0
+      ]
+    }
+  ],
+  "resource_path": "block-2.glb",
+  "sha256": "54de4900c9030d48ca4e05da9ccd1d2b13b03ec1f21bf6b6eedb7ed370519df6",
+  "size_bytes": 2401800,
+  "source_kind": "procedural_demo",
+  "triangles": 25008,
+  "unit": "m",
+  "uv_version": "triplanar@1",
+  "volume_m3": 0.00021104983918187218
+}

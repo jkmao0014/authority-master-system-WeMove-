@@ -1,0 +1,39 @@
+import {readFile,writeFile,mkdir,realpath} from 'node:fs/promises';import {resolve} from 'node:path';import {spawn} from 'node:child_process';import {createInterface} from 'node:readline';
+import {sha} from './register-ideal-range-tasks-v2.mjs';import {inferenceRecord} from './run-ideal-range-search-v2.mjs';
+import {initialPrefix} from '../assets/vendor/motion-design/IdealPrefixFeasibility.js';import {expandRange} from './lib/ideal-range-length.mjs';import {buildIdealTrackPath} from '../assets/vendor/motion-design/IdealTrackPath.js';
+const root=resolve(import.meta.dirname,'..'),out=resolve(root,'ml/data/phase6-ideal-conditional-challenge/v1');const json=async f=>JSON.parse(await readFile(f,'utf8'));
+export function tasks(){return [[5,6,4,3,3],[5,7,5,3,3],[6,6,4,4,2],[6,7,5,4,3],[5,8,6,3,3],[6,8,5,3,4],[7,7,6,4,3],[7,8,6,4,4]].map(([cols,rows,s,a,b])=>{
+ const d={inventory:{'2.glb':s,'5.glb':a,'6.glb':b,'MK.glb':1},workspace:{gridCols:cols,gridRows:rows,gridCount:cols,minLayer:0,maxLayer:2},minRouteLength:8,maxRouteLength:10,startCell:{col:1,row:1,layer:0},startOutputDirection:0};return {...d,taskId:'challenge-'+sha(JSON.stringify(d)).slice(0,20),taskFamilyId:sha(JSON.stringify({space:[cols,rows],inventory:[s,...[a,b].sort()],range:[8,10]})),split:'development-challenge',formalTrainingEligible:false};});}
+export function selectBeam(pool,method,width){
+ const order=key=>[...pool].sort((a,b)=>b[key]-a[key]||a.record.sampleId.localeCompare(b.record.sampleId));
+ if(method==='geometry')return order('geometry').slice(0,width);
+ if(method==='gnn')return order('rank').slice(0,width);
+ if(method!=='hybrid')throw Error('unknown-method');
+ const selected=order('geometry').slice(0,Math.ceil(width/2)),seen=new Set(selected.map(v=>v.record.sampleId));
+ for(const v of order('rank'))if(!seen.has(v.record.sampleId)){selected.push(v);seen.add(v.record.sampleId);if(selected.length===width)break;}
+ return selected.slice(0,width);
+}
+function worker(){const c=spawn('py',['-u','ml/ideal_conditional_search_worker.py'],{cwd:root,stdio:['pipe','pipe','pipe']}),pending=[],buffer=[];let error=null;
+ const fail=e=>{error=e;pending.splice(0).forEach(w=>w.reject(e));};createInterface({input:c.stdout}).on('line',s=>{try{const v=JSON.parse(s);pending.length?pending.shift().resolve(v):buffer.push(v);}catch(e){fail(e);}});c.stderr.on('data',d=>process.stderr.write(d));c.on('error',fail);c.on('exit',code=>fail(Error('worker-exit:'+code)));
+ const next=()=>buffer.length?Promise.resolve(buffer.shift()):error?Promise.reject(error):new Promise((resolve,reject)=>pending.push({resolve,reject}));return {ready:next(),async score(records){c.stdin.write(JSON.stringify({records})+'\n');const r=await next();if(r.error)throw Error(r.error);return r;},close(){c.stdin.end();}};
+}
+export async function search(task,method,p,score){let frontier=[initialPrefix(task)],attempts=0,hit=false,scored=0;const routes=new Map(),layers=[];const started=performance.now();
+ while(frontier.length&&!hit){const pool=new Map();for(const seq of frontier){const children=expandRange(task,seq,()=>{if(attempts>=p.budget){hit=true;return false;}attempts++;return true;});for(const child of children){const record=inferenceRecord(task,child),path=buildIdealTrackPath({functionalSequence:child});if(path.failures.some(f=>f.reason!=='unique-terminal-mk-required'))throw Error('illegal-path');
+  if(child.at(-1).modelName==='MK.glb')routes.set(record.sampleId,{candidateId:record.sampleId,nodes:record.nodes,centerlineLength:path.totalLengthCells,geometryStatus:'geometry-verified',rapierStatus:'not-run'});else pool.set(record.sampleId,{sequence:child,record,geometry:path.totalLengthCells});}if(hit)break;}
+  const items=[...pool.values()];if(method!=='geometry'&&items.length){const reply=await score(items.map(v=>v.record));if(reply.predictions.length!==items.length||reply.tensorOverlap!==0)throw Error('inference-audit');reply.predictions.forEach((v,i)=>{if(v.sampleId!==items[i].record.sampleId||!Number.isFinite(v.rankScore))throw Error('prediction-ID');items[i].rank=v.rankScore;});scored+=items.length;}
+  const kept=selectBeam(items,method,p.beamWidth);frontier=kept.map(v=>v.sequence);layers.push({depth:frontier[0]?.length??null,pool:items.length,kept:kept.map(v=>v.record.sampleId),attempts});
+ }
+ const sorted=[...routes.values()].sort((a,b)=>b.centerlineLength-a.centerlineLength||a.candidateId.localeCompare(b.candidateId));return {taskId:task.taskId,method,attempts,budgetStatus:hit?'budget-exhausted':'frontier-exhausted',scoredInputs:scored,wallTimeMs:performance.now()-started,bestLength:sorted[0]?.centerlineLength??null,bestCandidate:sorted[0]??null,routes:sorted,layers,executionError:null,formalTrainingEligible:false};}
+export async function main(){
+ if(process.argv.includes('--register')){
+  const previous=await json(resolve(root,'ml/data/phase6-ideal-conditional-search/v1/preregistration.json'));const families=new Set(previous.tasks.map(t=>t.taskFamilyId));const ts=tasks();if(ts.some(t=>families.has(t.taskFamilyId)))throw Error('old-task-overlap');
+  await mkdir(resolve(out,'..'),{recursive:true});await mkdir(out);await writeFile(resolve(out,'preregistration.json'),JSON.stringify({version:'conditional-challenge-v1',tasks:ts,methods:['geometry','gnn','hybrid'],beamWidth:4,budget:400,seed:20261012,model:previous.model,codeHash:sha(await readFile(import.meta.filename)),hybrid:'first two by geometry, fill other two by GNN excluding duplicates',scope:'new development tasks; 9-10 blocks outside training range; no independent paper test',reference:'not run; compare best discovered only, no optimality claim',trainingAllowed:false,formalTrainingEligible:false},null,2)+'\n',{flag:'wx'});console.log('Registered 8 tasks x 3 methods; no search.');return;
+ }
+ const p=await json(resolve(out,'preregistration.json'));if(p.codeHash!==sha(await readFile(import.meta.filename)))throw Error('code-hash');await writeFile(resolve(out,'run-started.json'),JSON.stringify({time:new Date().toISOString(),protocolHash:sha(await readFile(resolve(out,'preregistration.json')))},null,2)+'\n',{flag:'wx'});
+ const w=worker(),ready=await w.ready;if(ready.modelHash!==p.model.checkpointHash)throw Error('model-hash');const runs=[];
+ try{for(const t of p.tasks)for(const method of p.methods){let r;try{r=await search(t,method,p,rows=>w.score(rows));}catch(e){r={taskId:t.taskId,method,executionError:String(e),bestLength:null};}runs.push(r);await writeFile(resolve(out,t.taskId+'-'+method+'.json'),JSON.stringify(r,null,2)+'\n');console.log(`${runs.length}/24 ${method} ${r.bestLength} ${r.executionError}`);}}finally{w.close();}
+ const comparisons=p.tasks.map(t=>{const rs=runs.filter(r=>r.taskId===t.taskId);return {taskId:t.taskId,lengths:Object.fromEntries(rs.map(r=>[r.method,r.bestLength])),errors:rs.filter(r=>r.executionError).length};});
+ const summary=Object.fromEntries(p.methods.map(m=>{const rs=runs.filter(r=>r.method===m);return [m,{tasks:rs.length,found:rs.filter(r=>r.bestLength!==null).length,errors:rs.filter(r=>r.executionError).length,attempts:rs.reduce((s,r)=>s+(r.attempts??0),0),scoredInputs:rs.reduce((s,r)=>s+(r.scoredInputs??0),0),wallTimeMs:rs.reduce((s,r)=>s+(r.wallTimeMs??0),0)}];}));
+ await writeFile(resolve(out,'report.json'),JSON.stringify({summary,comparisons,trainingPerformed:false,rapierTrials:0,formalTrainingEligible:false},null,2)+'\n');const names=['preregistration.json','run-started.json','report.json',...runs.map(r=>r.taskId+'-'+r.method+'.json')];await writeFile(resolve(out,'manifest.json'),JSON.stringify({files:Object.fromEntries(await Promise.all(names.map(async f=>[f,sha(await readFile(resolve(out,f)))])))},null,2)+'\n');console.log(JSON.stringify({summary,comparisons},null,2));
+}
+if(process.argv[1]&&await realpath(process.argv[1])===await realpath(import.meta.filename))await main();

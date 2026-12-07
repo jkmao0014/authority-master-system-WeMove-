@@ -1,0 +1,69 @@
+{
+  "schema_version": "wemove-track-scheme@1",
+  "scheme_id": "",
+  "name": "缺口自由落球",
+  "category": "diagnostic",
+  "revision": 1,
+  "world_frame": "world",
+  "unit": "m",
+  "definitions": {
+    "edited/2": {
+      "kind": "catalog",
+      "model_id": "edited/2",
+      "model_sha256": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3"
+    }
+  },
+  "instances": [
+    {
+      "id": "b1",
+      "definition_ref": "edited/2",
+      "position_m": [
+        -0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "b3",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "build_order": [
+    "b1",
+    "b3"
+  ],
+  "start": {
+    "instance_id": "b1",
+    "port_id": "x-:2"
+  },
+  "finish": {
+    "instance_id": "b3",
+    "port_id": "x+:2"
+  },
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.26,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "connections": [],
+  "description": "移除中间积木，观察滚珠离轨、自由下落及地面接触。",
+  "example_id": "gap"
+}

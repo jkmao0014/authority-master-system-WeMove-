@@ -1,0 +1,138 @@
+{
+  "schema_version": "wemove-track-scheme@1",
+  "scheme_id": "",
+  "name": "三层阶梯落差",
+  "category": "multilevel",
+  "revision": 1,
+  "world_frame": "world",
+  "unit": "m",
+  "definitions": {
+    "base/base": {
+      "kind": "catalog",
+      "model_id": "base/base",
+      "model_sha256": "03751c426dd0fc7acb2ad5e1912d7fc4fdd9e7e09ea486ea414c2991d69def86"
+    },
+    "edited/2": {
+      "kind": "catalog",
+      "model_id": "edited/2",
+      "model_sha256": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3"
+    }
+  },
+  "instances": [
+    {
+      "id": "support-a1",
+      "definition_ref": "base/base",
+      "position_m": [
+        -0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "support-a2",
+      "definition_ref": "base/base",
+      "position_m": [
+        -0.048,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "support-b1",
+      "definition_ref": "base/base",
+      "position_m": [
+        0,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drop1",
+      "definition_ref": "edited/2",
+      "position_m": [
+        -0.048,
+        0,
+        0.12
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drop2",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drop3",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "build_order": [
+    "support-a1",
+    "support-a2",
+    "support-b1",
+    "drop1",
+    "drop2",
+    "drop3"
+  ],
+  "start": {
+    "instance_id": "drop1",
+    "port_id": "x-:2"
+  },
+  "finish": {
+    "instance_id": "drop3",
+    "port_id": "x+:2"
+  },
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.28,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "connections": [],
+  "description": "三层实心支撑与轨道；滚珠越过开口后在重力作用下落到下一层。",
+  "example_id": "cascade"
+}

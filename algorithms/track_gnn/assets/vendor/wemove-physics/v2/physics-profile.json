@@ -1,0 +1,32 @@
+{
+  "id": "gnn-unified-contact-v2",
+  "gravity_mps2": [
+    0,
+    0,
+    -9.81
+  ],
+  "time_step_s": 0.004166666666666667,
+  "solver_iterations": 8,
+  "allowed_linear_error_m": 0.00005,
+  "contact_frequency": 300,
+  "prediction_distance_m": 0.002,
+  "internal_edges_flags": 152,
+  "internal_edges_models": [
+    "edited/5",
+    "edited/6",
+    "edited/7",
+    "edited/8",
+    "edited/9",
+    "edited/10",
+    "edited/11"
+  ],
+  "linear_damping": 0.005,
+  "angular_damping": 0.04,
+  "density_kgpm3": 7800,
+  "recommended_ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.75,
+    "friction": 0.2,
+    "restitution": 0.05
+  }
+}

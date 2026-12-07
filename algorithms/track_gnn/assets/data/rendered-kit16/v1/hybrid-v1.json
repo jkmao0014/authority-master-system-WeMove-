@@ -1,0 +1,11 @@
+{
+  "version": "rendered-hybrid-four-seed-v1",
+  "directory": "output/rendered-hybrid/v1/f3fd0e2c-03ef-4e73-be9d-35c9327bde2a",
+  "summarySHA256": "fb726c287300c1c83e50299a9f9ef4123704dde904fe839a7809d82ad23c7ec7",
+  "auditSHA256": "e561d3cdeeb6028802f1c64b1dd8d962934d369a52574de757ed2dd4c94b4944",
+  "freshValidationSHA256": "df88310517c1cf8ce752d961b6e9ed8dd47ea8894c214276999b329f4e2d3bfa",
+  "reviewEntryId": "hybrid-hybrid-38",
+  "trained": false,
+  "deployed": false,
+  "independentTest": false
+}

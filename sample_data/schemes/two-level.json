@@ -1,0 +1,183 @@
+{
+  "schema_version": "wemove-track-scheme@1",
+  "scheme_id": "",
+  "name": "双层支撑直轨",
+  "category": "multilevel",
+  "revision": 1,
+  "world_frame": "world",
+  "unit": "m",
+  "definitions": {
+    "base/base": {
+      "kind": "catalog",
+      "model_id": "base/base",
+      "model_sha256": "03751c426dd0fc7acb2ad5e1912d7fc4fdd9e7e09ea486ea414c2991d69def86"
+    },
+    "edited/2": {
+      "kind": "catalog",
+      "model_id": "edited/2",
+      "model_sha256": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3"
+    }
+  },
+  "instances": [
+    {
+      "id": "support1",
+      "definition_ref": "base/base",
+      "position_m": [
+        -0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "support2",
+      "definition_ref": "base/base",
+      "position_m": [
+        0,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "support3",
+      "definition_ref": "base/base",
+      "position_m": [
+        0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "upper1",
+      "definition_ref": "edited/2",
+      "position_m": [
+        -0.048,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "upper2",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "upper3",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0.048,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "build_order": [
+    "support1",
+    "support2",
+    "support3",
+    "upper1",
+    "upper2",
+    "upper3"
+  ],
+  "start": {
+    "instance_id": "upper1",
+    "port_id": "x-:2"
+  },
+  "finish": {
+    "instance_id": "upper3",
+    "port_id": "x+:2"
+  },
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.3,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "connections": [
+    {
+      "source": {
+        "instance_id": "upper2",
+        "port_id": "x-:1"
+      },
+      "target": {
+        "instance_id": "upper1",
+        "port_id": "x+:1"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "upper2",
+        "port_id": "x-:2"
+      },
+      "target": {
+        "instance_id": "upper1",
+        "port_id": "x+:2"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "upper3",
+        "port_id": "x-:1"
+      },
+      "target": {
+        "instance_id": "upper2",
+        "port_id": "x+:1"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "upper3",
+        "port_id": "x-:2"
+      },
+      "target": {
+        "instance_id": "upper2",
+        "port_id": "x+:2"
+      },
+      "distance_m": 0
+    }
+  ],
+  "description": "底层三块支撑，上层三块轨道；层底高 0 / 48 mm。",
+  "example_id": "two-level"
+}

@@ -1,0 +1,8 @@
+{
+  "deployed": false,
+  "directory": "ml/experiments/rendered-v085/v4/f97cf4f6b6d16b232bad1e54ac65ffc5bb73777fc056e8b57112dbd01b119004",
+  "manifestSHA256": "012de3444cc7673a0664903a7a3e0a40460c8b75e3a9820d7d885eb9cf845a6f",
+  "reportSHA256": "09aac0ce43df3dbab50d465d2b265b37c8fb06b0da752900ae516795c36ab780",
+  "trained": true,
+  "version": "rendered-kit16-v085-gnn-v4-retrain"
+}

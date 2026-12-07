@@ -1,0 +1,9154 @@
+[
+  {
+    "body": "full",
+    "index": 0,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      0
+    ]
+  },
+  {
+    "body": "full",
+    "index": 1,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      1
+    ]
+  },
+  {
+    "body": "full",
+    "index": 2,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      2,
+      47
+    ]
+  },
+  {
+    "body": "full",
+    "index": 3,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      3
+    ]
+  },
+  {
+    "body": "full",
+    "index": 4,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      4,
+      68
+    ]
+  },
+  {
+    "body": "full",
+    "index": 5,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      5
+    ]
+  },
+  {
+    "body": "full",
+    "index": 6,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      6
+    ]
+  },
+  {
+    "body": "full",
+    "index": 7,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      7,
+      42
+    ]
+  },
+  {
+    "body": "full",
+    "index": 8,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      8
+    ]
+  },
+  {
+    "body": "full",
+    "index": 9,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      9,
+      63
+    ]
+  },
+  {
+    "body": "full",
+    "index": 10,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      10,
+      89
+    ]
+  },
+  {
+    "body": "full",
+    "index": 11,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      11,
+      84
+    ]
+  },
+  {
+    "body": "full",
+    "index": 12,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      12,
+      94
+    ]
+  },
+  {
+    "body": "full",
+    "index": 13,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      13
+    ]
+  },
+  {
+    "body": "full",
+    "index": 14,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      14
+    ]
+  },
+  {
+    "body": "full",
+    "index": 15,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      15,
+      52
+    ]
+  },
+  {
+    "body": "full",
+    "index": 16,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      16
+    ]
+  },
+  {
+    "body": "full",
+    "index": 17,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      17,
+      73
+    ]
+  },
+  {
+    "body": "full",
+    "index": 18,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      18,
+      110
+    ]
+  },
+  {
+    "body": "full",
+    "index": 19,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      19,
+      105
+    ]
+  },
+  {
+    "body": "full",
+    "index": 20,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      20,
+      115
+    ]
+  },
+  {
+    "body": "full",
+    "index": 21,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      24,
+      0
+    ],
+    "cut_mm": [
+      0,
+      24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      21
+    ]
+  },
+  {
+    "body": "full",
+    "index": 22,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      24,
+      12
+    ],
+    "cut_mm": [
+      0,
+      24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      22
+    ]
+  },
+  {
+    "body": "full",
+    "index": 23,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      24,
+      22
+    ],
+    "cut_mm": [
+      0,
+      24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      23,
+      51
+    ]
+  },
+  {
+    "body": "full",
+    "index": 24,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      24,
+      -12
+    ],
+    "cut_mm": [
+      0,
+      24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      24
+    ]
+  },
+  {
+    "body": "full",
+    "index": 25,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      24,
+      -22
+    ],
+    "cut_mm": [
+      0,
+      24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      25,
+      72
+    ]
+  },
+  {
+    "body": "full",
+    "index": 26,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      24,
+      0
+    ],
+    "cut_mm": [
+      12,
+      24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      26
+    ]
+  },
+  {
+    "body": "full",
+    "index": 27,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      24,
+      12
+    ],
+    "cut_mm": [
+      12,
+      24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      27
+    ]
+  },
+  {
+    "body": "full",
+    "index": 28,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      24,
+      22
+    ],
+    "cut_mm": [
+      12,
+      24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      28,
+      46
+    ]
+  },
+  {
+    "body": "full",
+    "index": 29,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      24,
+      -12
+    ],
+    "cut_mm": [
+      12,
+      24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      29
+    ]
+  },
+  {
+    "body": "full",
+    "index": 30,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      24,
+      -22
+    ],
+    "cut_mm": [
+      12,
+      24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      30,
+      67
+    ]
+  },
+  {
+    "body": "full",
+    "index": 31,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      24,
+      0
+    ],
+    "cut_mm": [
+      24,
+      24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      31,
+      93
+    ]
+  },
+  {
+    "body": "full",
+    "index": 32,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      24,
+      12
+    ],
+    "cut_mm": [
+      24,
+      24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      32,
+      88
+    ]
+  },
+  {
+    "body": "full",
+    "index": 33,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      24,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      33,
+      98
+    ]
+  },
+  {
+    "body": "full",
+    "index": 34,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      24,
+      0
+    ],
+    "cut_mm": [
+      -12,
+      24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      34
+    ]
+  },
+  {
+    "body": "full",
+    "index": 35,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      24,
+      12
+    ],
+    "cut_mm": [
+      -12,
+      24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      35
+    ]
+  },
+  {
+    "body": "full",
+    "index": 36,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      24,
+      22
+    ],
+    "cut_mm": [
+      -12,
+      24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      36,
+      56
+    ]
+  },
+  {
+    "body": "full",
+    "index": 37,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      24,
+      -12
+    ],
+    "cut_mm": [
+      -12,
+      24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      37
+    ]
+  },
+  {
+    "body": "full",
+    "index": 38,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      24,
+      -22
+    ],
+    "cut_mm": [
+      -12,
+      24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      38,
+      77
+    ]
+  },
+  {
+    "body": "full",
+    "index": 39,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      24,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      39,
+      114
+    ]
+  },
+  {
+    "body": "full",
+    "index": 40,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      24,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      40,
+      109
+    ]
+  },
+  {
+    "body": "full",
+    "index": 41,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      24,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      41,
+      119
+    ]
+  },
+  {
+    "body": "full",
+    "index": 42,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      7,
+      42
+    ]
+  },
+  {
+    "body": "full",
+    "index": 43,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      12,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      43
+    ]
+  },
+  {
+    "body": "full",
+    "index": 44,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      0,
+      24
+    ],
+    "cut_mm": [
+      12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      44
+    ]
+  },
+  {
+    "body": "full",
+    "index": 45,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      12,
+      24
+    ],
+    "cut_mm": [
+      12,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      45
+    ]
+  },
+  {
+    "body": "full",
+    "index": 46,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      22,
+      24
+    ],
+    "cut_mm": [
+      12,
+      24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      28,
+      46
+    ]
+  },
+  {
+    "body": "full",
+    "index": 47,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      2,
+      47
+    ]
+  },
+  {
+    "body": "full",
+    "index": 48,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      0,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      48
+    ]
+  },
+  {
+    "body": "full",
+    "index": 49,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      0,
+      24
+    ],
+    "cut_mm": [
+      0,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      49
+    ]
+  },
+  {
+    "body": "full",
+    "index": 50,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      12,
+      24
+    ],
+    "cut_mm": [
+      0,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      50
+    ]
+  },
+  {
+    "body": "full",
+    "index": 51,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      22,
+      24
+    ],
+    "cut_mm": [
+      0,
+      24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      23,
+      51
+    ]
+  },
+  {
+    "body": "full",
+    "index": 52,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      15,
+      52
+    ]
+  },
+  {
+    "body": "full",
+    "index": 53,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      53
+    ]
+  },
+  {
+    "body": "full",
+    "index": 54,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      0,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      54
+    ]
+  },
+  {
+    "body": "full",
+    "index": 55,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      12,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      55
+    ]
+  },
+  {
+    "body": "full",
+    "index": 56,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      22,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      36,
+      56
+    ]
+  },
+  {
+    "body": "full",
+    "index": 57,
+    "platform_face": "y-",
+    "display_mm": [
+      22,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      57,
+      99
+    ]
+  },
+  {
+    "body": "full",
+    "index": 58,
+    "platform_face": "y-",
+    "display_mm": [
+      22,
+      0,
+      24
+    ],
+    "cut_mm": [
+      24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      58,
+      100
+    ]
+  },
+  {
+    "body": "full",
+    "index": 59,
+    "platform_face": "y-",
+    "display_mm": [
+      22,
+      12,
+      24
+    ],
+    "cut_mm": [
+      24,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      59,
+      101
+    ]
+  },
+  {
+    "body": "full",
+    "index": 60,
+    "platform_face": "y-",
+    "display_mm": [
+      -22,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      60,
+      120
+    ]
+  },
+  {
+    "body": "full",
+    "index": 61,
+    "platform_face": "y-",
+    "display_mm": [
+      -22,
+      0,
+      24
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      61,
+      121
+    ]
+  },
+  {
+    "body": "full",
+    "index": 62,
+    "platform_face": "y-",
+    "display_mm": [
+      -22,
+      12,
+      24
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      62,
+      122
+    ]
+  },
+  {
+    "body": "full",
+    "index": 63,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      9,
+      63
+    ]
+  },
+  {
+    "body": "full",
+    "index": 64,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      64
+    ]
+  },
+  {
+    "body": "full",
+    "index": 65,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      65
+    ]
+  },
+  {
+    "body": "full",
+    "index": 66,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      12,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      66
+    ]
+  },
+  {
+    "body": "full",
+    "index": 67,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      22,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      30,
+      67
+    ]
+  },
+  {
+    "body": "full",
+    "index": 68,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      4,
+      68
+    ]
+  },
+  {
+    "body": "full",
+    "index": 69,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      69
+    ]
+  },
+  {
+    "body": "full",
+    "index": 70,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      70
+    ]
+  },
+  {
+    "body": "full",
+    "index": 71,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      12,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      71
+    ]
+  },
+  {
+    "body": "full",
+    "index": 72,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      22,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      25,
+      72
+    ]
+  },
+  {
+    "body": "full",
+    "index": 73,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      17,
+      73
+    ]
+  },
+  {
+    "body": "full",
+    "index": 74,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      74
+    ]
+  },
+  {
+    "body": "full",
+    "index": 75,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      75
+    ]
+  },
+  {
+    "body": "full",
+    "index": 76,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      12,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      76
+    ]
+  },
+  {
+    "body": "full",
+    "index": 77,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      22,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      38,
+      77
+    ]
+  },
+  {
+    "body": "full",
+    "index": 78,
+    "platform_face": "y+",
+    "display_mm": [
+      22,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      78,
+      102
+    ]
+  },
+  {
+    "body": "full",
+    "index": 79,
+    "platform_face": "y+",
+    "display_mm": [
+      22,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      79,
+      103
+    ]
+  },
+  {
+    "body": "full",
+    "index": 80,
+    "platform_face": "y+",
+    "display_mm": [
+      22,
+      12,
+      -24
+    ],
+    "cut_mm": [
+      24,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      80,
+      104
+    ]
+  },
+  {
+    "body": "full",
+    "index": 81,
+    "platform_face": "y+",
+    "display_mm": [
+      -22,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      81,
+      123
+    ]
+  },
+  {
+    "body": "full",
+    "index": 82,
+    "platform_face": "y+",
+    "display_mm": [
+      -22,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      82,
+      124
+    ]
+  },
+  {
+    "body": "full",
+    "index": 83,
+    "platform_face": "y+",
+    "display_mm": [
+      -22,
+      12,
+      -24
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      83,
+      125
+    ]
+  },
+  {
+    "body": "full",
+    "index": 84,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      11,
+      84
+    ]
+  },
+  {
+    "body": "full",
+    "index": 85,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      85
+    ]
+  },
+  {
+    "body": "full",
+    "index": 86,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      86
+    ]
+  },
+  {
+    "body": "full",
+    "index": 87,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      12,
+      12
+    ],
+    "cut_mm": [
+      24,
+      12,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      87
+    ]
+  },
+  {
+    "body": "full",
+    "index": 88,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      22,
+      12
+    ],
+    "cut_mm": [
+      24,
+      24,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      32,
+      88
+    ]
+  },
+  {
+    "body": "full",
+    "index": 89,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      10,
+      89
+    ]
+  },
+  {
+    "body": "full",
+    "index": 90,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      90
+    ]
+  },
+  {
+    "body": "full",
+    "index": 91,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      0
+    ],
+    "cut_mm": [
+      24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      91
+    ]
+  },
+  {
+    "body": "full",
+    "index": 92,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      12,
+      0
+    ],
+    "cut_mm": [
+      24,
+      12,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      92
+    ]
+  },
+  {
+    "body": "full",
+    "index": 93,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      22,
+      0
+    ],
+    "cut_mm": [
+      24,
+      24,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      31,
+      93
+    ]
+  },
+  {
+    "body": "full",
+    "index": 94,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      12,
+      94
+    ]
+  },
+  {
+    "body": "full",
+    "index": 95,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      95
+    ]
+  },
+  {
+    "body": "full",
+    "index": 96,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      96
+    ]
+  },
+  {
+    "body": "full",
+    "index": 97,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      12,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      97
+    ]
+  },
+  {
+    "body": "full",
+    "index": 98,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      22,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      24,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      33,
+      98
+    ]
+  },
+  {
+    "body": "full",
+    "index": 99,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      22
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      57,
+      99
+    ]
+  },
+  {
+    "body": "full",
+    "index": 100,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      22
+    ],
+    "cut_mm": [
+      24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      58,
+      100
+    ]
+  },
+  {
+    "body": "full",
+    "index": 101,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      12,
+      22
+    ],
+    "cut_mm": [
+      24,
+      12,
+      24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      59,
+      101
+    ]
+  },
+  {
+    "body": "full",
+    "index": 102,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      -22
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      78,
+      102
+    ]
+  },
+  {
+    "body": "full",
+    "index": 103,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      -22
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      79,
+      103
+    ]
+  },
+  {
+    "body": "full",
+    "index": 104,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      12,
+      -22
+    ],
+    "cut_mm": [
+      24,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      80,
+      104
+    ]
+  },
+  {
+    "body": "full",
+    "index": 105,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      19,
+      105
+    ]
+  },
+  {
+    "body": "full",
+    "index": 106,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      106
+    ]
+  },
+  {
+    "body": "full",
+    "index": 107,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      107
+    ]
+  },
+  {
+    "body": "full",
+    "index": 108,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      12,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      108
+    ]
+  },
+  {
+    "body": "full",
+    "index": 109,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      22,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      24,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      40,
+      109
+    ]
+  },
+  {
+    "body": "full",
+    "index": 110,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      18,
+      110
+    ]
+  },
+  {
+    "body": "full",
+    "index": 111,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      111
+    ]
+  },
+  {
+    "body": "full",
+    "index": 112,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      112
+    ]
+  },
+  {
+    "body": "full",
+    "index": 113,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      12,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      113
+    ]
+  },
+  {
+    "body": "full",
+    "index": 114,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      22,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      24,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      39,
+      114
+    ]
+  },
+  {
+    "body": "full",
+    "index": 115,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      20,
+      115
+    ]
+  },
+  {
+    "body": "full",
+    "index": 116,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      116
+    ]
+  },
+  {
+    "body": "full",
+    "index": 117,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      117
+    ]
+  },
+  {
+    "body": "full",
+    "index": 118,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      12,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      118
+    ]
+  },
+  {
+    "body": "full",
+    "index": 119,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      22,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      24,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      41,
+      119
+    ]
+  },
+  {
+    "body": "full",
+    "index": 120,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      22
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      60,
+      120
+    ]
+  },
+  {
+    "body": "full",
+    "index": 121,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      22
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      61,
+      121
+    ]
+  },
+  {
+    "body": "full",
+    "index": 122,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      12,
+      22
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      62,
+      122
+    ]
+  },
+  {
+    "body": "full",
+    "index": 123,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      -22
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      81,
+      123
+    ]
+  },
+  {
+    "body": "full",
+    "index": 124,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      -22
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      82,
+      124
+    ]
+  },
+  {
+    "body": "full",
+    "index": 125,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      12,
+      -22
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      83,
+      125
+    ]
+  },
+  {
+    "body": "full",
+    "index": 126,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      15,
+      0
+    ],
+    "cut_mm": [
+      0,
+      15,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      126
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 0,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      0
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 1,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      1
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 2,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      2,
+      46
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 3,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      3
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 4,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      4,
+      62
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 5,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      5
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 6,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      6
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 7,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      7,
+      42
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 8,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      8
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 9,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      9,
+      58
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 10,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      10,
+      78
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 11,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      11,
+      74
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 12,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      12,
+      82
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 13,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      13
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 14,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      14
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 15,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      15,
+      50
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 16,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      16
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 17,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      17,
+      66
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 18,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      18,
+      94
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 19,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      19,
+      90
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 20,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      20,
+      98
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 21,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      12,
+      0
+    ],
+    "cut_mm": [
+      0,
+      12,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      21
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 22,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      12,
+      12
+    ],
+    "cut_mm": [
+      0,
+      12,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      22
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 23,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      12,
+      22
+    ],
+    "cut_mm": [
+      0,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      23,
+      49
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 24,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      12,
+      -12
+    ],
+    "cut_mm": [
+      0,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      24
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 25,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      12,
+      -22
+    ],
+    "cut_mm": [
+      0,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      25,
+      65
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 26,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      12,
+      0
+    ],
+    "cut_mm": [
+      12,
+      12,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      26
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 27,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      12,
+      12
+    ],
+    "cut_mm": [
+      12,
+      12,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      27
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 28,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      12,
+      22
+    ],
+    "cut_mm": [
+      12,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      28,
+      45
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 29,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      12,
+      -12
+    ],
+    "cut_mm": [
+      12,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      29
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 30,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      12,
+      -22
+    ],
+    "cut_mm": [
+      12,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      30,
+      61
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 31,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      12,
+      0
+    ],
+    "cut_mm": [
+      24,
+      12,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      31,
+      81
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 32,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      12,
+      12
+    ],
+    "cut_mm": [
+      24,
+      12,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      32,
+      77
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 33,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      12,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      33,
+      85
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 34,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      12,
+      0
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      34
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 35,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      12,
+      12
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      35
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 36,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      12,
+      22
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      36,
+      53
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 37,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      12,
+      -12
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      37
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 38,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      12,
+      -22
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      38,
+      69
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 39,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      12,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      39,
+      97
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 40,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      12,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      40,
+      93
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 41,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      12,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      41,
+      101
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 42,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      7,
+      42
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 43,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      12,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      43
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 44,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      0,
+      24
+    ],
+    "cut_mm": [
+      12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      44
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 45,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      10,
+      24
+    ],
+    "cut_mm": [
+      12,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      28,
+      45
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 46,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      2,
+      46
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 47,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      0,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      47
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 48,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      0,
+      24
+    ],
+    "cut_mm": [
+      0,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      48
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 49,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      10,
+      24
+    ],
+    "cut_mm": [
+      0,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      23,
+      49
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 50,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      15,
+      50
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 51,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      51
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 52,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      0,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      52
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 53,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      10,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      36,
+      53
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 54,
+    "platform_face": "y-",
+    "display_mm": [
+      22,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      54,
+      86
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 55,
+    "platform_face": "y-",
+    "display_mm": [
+      22,
+      0,
+      24
+    ],
+    "cut_mm": [
+      24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      55,
+      87
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 56,
+    "platform_face": "y-",
+    "display_mm": [
+      -22,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      56,
+      102
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 57,
+    "platform_face": "y-",
+    "display_mm": [
+      -22,
+      0,
+      24
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      57,
+      103
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 58,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      9,
+      58
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 59,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      59
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 60,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      60
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 61,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      10,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      30,
+      61
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 62,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      4,
+      62
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 63,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      63
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 64,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      64
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 65,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      10,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      25,
+      65
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 66,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      17,
+      66
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 67,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      67
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 68,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      68
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 69,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      10,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      38,
+      69
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 70,
+    "platform_face": "y+",
+    "display_mm": [
+      22,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      70,
+      88
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 71,
+    "platform_face": "y+",
+    "display_mm": [
+      22,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      71,
+      89
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 72,
+    "platform_face": "y+",
+    "display_mm": [
+      -22,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      72,
+      104
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 73,
+    "platform_face": "y+",
+    "display_mm": [
+      -22,
+      0,
+      -24
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      73,
+      105
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 74,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      11,
+      74
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 75,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      75
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 76,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      76
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 77,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      10,
+      12
+    ],
+    "cut_mm": [
+      24,
+      12,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      32,
+      77
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 78,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      10,
+      78
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 79,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      79
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 80,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      0
+    ],
+    "cut_mm": [
+      24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      80
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 81,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      10,
+      0
+    ],
+    "cut_mm": [
+      24,
+      12,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      31,
+      81
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 82,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      12,
+      82
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 83,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      83
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 84,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      84
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 85,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      10,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      33,
+      85
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 86,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      22
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      54,
+      86
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 87,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      22
+    ],
+    "cut_mm": [
+      24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      55,
+      87
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 88,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      -22
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      70,
+      88
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 89,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      0,
+      -22
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      71,
+      89
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 90,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      19,
+      90
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 91,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      91
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 92,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      92
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 93,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      10,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      40,
+      93
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 94,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      18,
+      94
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 95,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      95
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 96,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      96
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 97,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      10,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      39,
+      97
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 98,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      20,
+      98
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 99,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      99
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 100,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      100
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 101,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      10,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      12,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      41,
+      101
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 102,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      22
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      56,
+      102
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 103,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      22
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      57,
+      103
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 104,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      -22
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      72,
+      104
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 105,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      0,
+      -22
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      73,
+      105
+    ]
+  },
+  {
+    "body": "threequater",
+    "index": 106,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      1,
+      0
+    ],
+    "cut_mm": [
+      0,
+      1,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      106
+    ]
+  },
+  {
+    "body": "half",
+    "index": 0,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      0
+    ]
+  },
+  {
+    "body": "half",
+    "index": 1,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      1
+    ]
+  },
+  {
+    "body": "half",
+    "index": 2,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      2,
+      45
+    ]
+  },
+  {
+    "body": "half",
+    "index": 3,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      3
+    ]
+  },
+  {
+    "body": "half",
+    "index": 4,
+    "platform_face": "z-",
+    "display_mm": [
+      0,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      4,
+      56
+    ]
+  },
+  {
+    "body": "half",
+    "index": 5,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      5
+    ]
+  },
+  {
+    "body": "half",
+    "index": 6,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      6
+    ]
+  },
+  {
+    "body": "half",
+    "index": 7,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      7,
+      42
+    ]
+  },
+  {
+    "body": "half",
+    "index": 8,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      8
+    ]
+  },
+  {
+    "body": "half",
+    "index": 9,
+    "platform_face": "z-",
+    "display_mm": [
+      12,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      9,
+      53
+    ]
+  },
+  {
+    "body": "half",
+    "index": 10,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      10,
+      67
+    ]
+  },
+  {
+    "body": "half",
+    "index": 11,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      11,
+      64
+    ]
+  },
+  {
+    "body": "half",
+    "index": 12,
+    "platform_face": "z-",
+    "display_mm": [
+      22,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      12,
+      70
+    ]
+  },
+  {
+    "body": "half",
+    "index": 13,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      13
+    ]
+  },
+  {
+    "body": "half",
+    "index": 14,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      14
+    ]
+  },
+  {
+    "body": "half",
+    "index": 15,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      22
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      15,
+      48
+    ]
+  },
+  {
+    "body": "half",
+    "index": 16,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      16
+    ]
+  },
+  {
+    "body": "half",
+    "index": 17,
+    "platform_face": "z-",
+    "display_mm": [
+      -12,
+      -24,
+      -22
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      17,
+      59
+    ]
+  },
+  {
+    "body": "half",
+    "index": 18,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      18,
+      78
+    ]
+  },
+  {
+    "body": "half",
+    "index": 19,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      19,
+      75
+    ]
+  },
+  {
+    "body": "half",
+    "index": 20,
+    "platform_face": "z-",
+    "display_mm": [
+      -22,
+      -24,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      -1,
+      0
+    ],
+    "shared_indices": [
+      20,
+      81
+    ]
+  },
+  {
+    "body": "half",
+    "index": 21,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      0,
+      0
+    ],
+    "cut_mm": [
+      0,
+      0,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      21
+    ]
+  },
+  {
+    "body": "half",
+    "index": 22,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      0,
+      12
+    ],
+    "cut_mm": [
+      0,
+      0,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      22
+    ]
+  },
+  {
+    "body": "half",
+    "index": 23,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      0,
+      22
+    ],
+    "cut_mm": [
+      0,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      23,
+      47
+    ]
+  },
+  {
+    "body": "half",
+    "index": 24,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      0,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      24
+    ]
+  },
+  {
+    "body": "half",
+    "index": 25,
+    "platform_face": "z+",
+    "display_mm": [
+      0,
+      0,
+      -22
+    ],
+    "cut_mm": [
+      0,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      25,
+      58
+    ]
+  },
+  {
+    "body": "half",
+    "index": 26,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      0,
+      0
+    ],
+    "cut_mm": [
+      12,
+      0,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      26
+    ]
+  },
+  {
+    "body": "half",
+    "index": 27,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      0,
+      12
+    ],
+    "cut_mm": [
+      12,
+      0,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      27
+    ]
+  },
+  {
+    "body": "half",
+    "index": 28,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      0,
+      22
+    ],
+    "cut_mm": [
+      12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      28,
+      44
+    ]
+  },
+  {
+    "body": "half",
+    "index": 29,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      12,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      29
+    ]
+  },
+  {
+    "body": "half",
+    "index": 30,
+    "platform_face": "z+",
+    "display_mm": [
+      12,
+      0,
+      -22
+    ],
+    "cut_mm": [
+      12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      30,
+      55
+    ]
+  },
+  {
+    "body": "half",
+    "index": 31,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      0,
+      0
+    ],
+    "cut_mm": [
+      24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      31,
+      69
+    ]
+  },
+  {
+    "body": "half",
+    "index": 32,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      0,
+      12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      32,
+      66
+    ]
+  },
+  {
+    "body": "half",
+    "index": 33,
+    "platform_face": "z+",
+    "display_mm": [
+      22,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      33,
+      72
+    ]
+  },
+  {
+    "body": "half",
+    "index": 34,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      0,
+      0
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      34
+    ]
+  },
+  {
+    "body": "half",
+    "index": 35,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      0,
+      12
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      35
+    ]
+  },
+  {
+    "body": "half",
+    "index": 36,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      0,
+      22
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      36,
+      50
+    ]
+  },
+  {
+    "body": "half",
+    "index": 37,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      37
+    ]
+  },
+  {
+    "body": "half",
+    "index": 38,
+    "platform_face": "z+",
+    "display_mm": [
+      -12,
+      0,
+      -22
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      38,
+      61
+    ]
+  },
+  {
+    "body": "half",
+    "index": 39,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      0,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      39,
+      80
+    ]
+  },
+  {
+    "body": "half",
+    "index": 40,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      0,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      40,
+      77
+    ]
+  },
+  {
+    "body": "half",
+    "index": 41,
+    "platform_face": "z+",
+    "display_mm": [
+      -22,
+      0,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      0,
+      -1,
+      0
+    ],
+    "surface_normal": [
+      0,
+      1,
+      0
+    ],
+    "shared_indices": [
+      41,
+      83
+    ]
+  },
+  {
+    "body": "half",
+    "index": 42,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      7,
+      42
+    ]
+  },
+  {
+    "body": "half",
+    "index": 43,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      12,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      43
+    ]
+  },
+  {
+    "body": "half",
+    "index": 44,
+    "platform_face": "y-",
+    "display_mm": [
+      12,
+      -2,
+      24
+    ],
+    "cut_mm": [
+      12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      28,
+      44
+    ]
+  },
+  {
+    "body": "half",
+    "index": 45,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      2,
+      45
+    ]
+  },
+  {
+    "body": "half",
+    "index": 46,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      0,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      46
+    ]
+  },
+  {
+    "body": "half",
+    "index": 47,
+    "platform_face": "y-",
+    "display_mm": [
+      0,
+      -2,
+      24
+    ],
+    "cut_mm": [
+      0,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      23,
+      47
+    ]
+  },
+  {
+    "body": "half",
+    "index": 48,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      -22,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      15,
+      48
+    ]
+  },
+  {
+    "body": "half",
+    "index": 49,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      49
+    ]
+  },
+  {
+    "body": "half",
+    "index": 50,
+    "platform_face": "y-",
+    "display_mm": [
+      -12,
+      -2,
+      24
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      36,
+      50
+    ]
+  },
+  {
+    "body": "half",
+    "index": 51,
+    "platform_face": "y-",
+    "display_mm": [
+      22,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      51,
+      73
+    ]
+  },
+  {
+    "body": "half",
+    "index": 52,
+    "platform_face": "y-",
+    "display_mm": [
+      -22,
+      -12,
+      24
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      -1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      1
+    ],
+    "shared_indices": [
+      52,
+      84
+    ]
+  },
+  {
+    "body": "half",
+    "index": 53,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      9,
+      53
+    ]
+  },
+  {
+    "body": "half",
+    "index": 54,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      54
+    ]
+  },
+  {
+    "body": "half",
+    "index": 55,
+    "platform_face": "y+",
+    "display_mm": [
+      12,
+      -2,
+      -24
+    ],
+    "cut_mm": [
+      12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      30,
+      55
+    ]
+  },
+  {
+    "body": "half",
+    "index": 56,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      4,
+      56
+    ]
+  },
+  {
+    "body": "half",
+    "index": 57,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      57
+    ]
+  },
+  {
+    "body": "half",
+    "index": 58,
+    "platform_face": "y+",
+    "display_mm": [
+      0,
+      -2,
+      -24
+    ],
+    "cut_mm": [
+      0,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      25,
+      58
+    ]
+  },
+  {
+    "body": "half",
+    "index": 59,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      -22,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      -24,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      17,
+      59
+    ]
+  },
+  {
+    "body": "half",
+    "index": 60,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      60
+    ]
+  },
+  {
+    "body": "half",
+    "index": 61,
+    "platform_face": "y+",
+    "display_mm": [
+      -12,
+      -2,
+      -24
+    ],
+    "cut_mm": [
+      -12,
+      0,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      38,
+      61
+    ]
+  },
+  {
+    "body": "half",
+    "index": 62,
+    "platform_face": "y+",
+    "display_mm": [
+      22,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      62,
+      74
+    ]
+  },
+  {
+    "body": "half",
+    "index": 63,
+    "platform_face": "y+",
+    "display_mm": [
+      -22,
+      -12,
+      -24
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      0,
+      0,
+      1
+    ],
+    "surface_normal": [
+      0,
+      0,
+      -1
+    ],
+    "shared_indices": [
+      63,
+      85
+    ]
+  },
+  {
+    "body": "half",
+    "index": 64,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      11,
+      64
+    ]
+  },
+  {
+    "body": "half",
+    "index": 65,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      12
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      65
+    ]
+  },
+  {
+    "body": "half",
+    "index": 66,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -2,
+      12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      32,
+      66
+    ]
+  },
+  {
+    "body": "half",
+    "index": 67,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      10,
+      67
+    ]
+  },
+  {
+    "body": "half",
+    "index": 68,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      0
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      68
+    ]
+  },
+  {
+    "body": "half",
+    "index": 69,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -2,
+      0
+    ],
+    "cut_mm": [
+      24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      31,
+      69
+    ]
+  },
+  {
+    "body": "half",
+    "index": 70,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -22,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      12,
+      70
+    ]
+  },
+  {
+    "body": "half",
+    "index": 71,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      71
+    ]
+  },
+  {
+    "body": "half",
+    "index": 72,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -2,
+      -12
+    ],
+    "cut_mm": [
+      24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      33,
+      72
+    ]
+  },
+  {
+    "body": "half",
+    "index": 73,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      22
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      51,
+      73
+    ]
+  },
+  {
+    "body": "half",
+    "index": 74,
+    "platform_face": "x+",
+    "display_mm": [
+      24,
+      -12,
+      -22
+    ],
+    "cut_mm": [
+      24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      -1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      62,
+      74
+    ]
+  },
+  {
+    "body": "half",
+    "index": 75,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      19,
+      75
+    ]
+  },
+  {
+    "body": "half",
+    "index": 76,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      76
+    ]
+  },
+  {
+    "body": "half",
+    "index": 77,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -2,
+      12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      40,
+      77
+    ]
+  },
+  {
+    "body": "half",
+    "index": 78,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      18,
+      78
+    ]
+  },
+  {
+    "body": "half",
+    "index": 79,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      79
+    ]
+  },
+  {
+    "body": "half",
+    "index": 80,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -2,
+      0
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      0
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      39,
+      80
+    ]
+  },
+  {
+    "body": "half",
+    "index": 81,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -22,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -24,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      20,
+      81
+    ]
+  },
+  {
+    "body": "half",
+    "index": 82,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      82
+    ]
+  },
+  {
+    "body": "half",
+    "index": 83,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -2,
+      -12
+    ],
+    "cut_mm": [
+      -24,
+      0,
+      -12
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      41,
+      83
+    ]
+  },
+  {
+    "body": "half",
+    "index": 84,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      22
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      52,
+      84
+    ]
+  },
+  {
+    "body": "half",
+    "index": 85,
+    "platform_face": "x-",
+    "display_mm": [
+      -24,
+      -12,
+      -22
+    ],
+    "cut_mm": [
+      -24,
+      -12,
+      -24
+    ],
+    "cut_normal": [
+      1,
+      0,
+      0
+    ],
+    "surface_normal": [
+      -1,
+      0,
+      0
+    ],
+    "shared_indices": [
+      63,
+      85
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+# Local platform services with persistent volumes.
+name: wemove
+x-platform: &platform
+  build:
+    context: ..
+    dockerfile: infra/Dockerfile.api
+  environment: &env
+    PYTHONPATH: /app/services/api:/app/packages/wemove-codes:/app
+    DATABASE_URL: postgresql+psycopg://wemove:${POSTGRES_PASSWORD:?run scripts/init_env.py}@postgres:5432/wemove
+    REDIS_URL: redis://redis:6379/0
+    TASK_MODE: celery
+    S3_ENDPOINT: http://minio:9000
+    S3_ACCESS_KEY: ${MINIO_ROOT_USER:?run scripts/init_env.py}
+    S3_SECRET_KEY: ${MINIO_ROOT_PASSWORD:?run scripts/init_env.py}
+    S3_BUCKET: wemove
+    WEMOVE_ADMIN_TOKEN: ${WEMOVE_ADMIN_TOKEN:?run scripts/init_env.py}
+    SERVICE_TOKEN: ${SERVICE_TOKEN:?run scripts/init_env.py}
+    GEOMETRY_URL: http://geometry-worker:8011
+    GATEWAY_URL: http://robot-gateway-mock:8012
+    WEMOVE_DATA_DIR: /data
+    ASSEMBLY_AI_URL: ${ASSEMBLY_AI_URL:-}
+    ASSEMBLY_AI_ALLOWED_HOSTS: ${ASSEMBLY_AI_ALLOWED_HOSTS:-}
+    ASSEMBLY_AI_TOKEN: ${ASSEMBLY_AI_TOKEN:-}
+  volumes: [api-data:/data]
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: wemove
+      POSTGRES_USER: wemove
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/init_env.py}
+    volumes: [postgres-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U wemove -d wemove"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    command: [redis-server, --appendonly, "yes"]
+    volumes: [redis-data:/data]
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  minio:
+    image: minio/minio:RELEASE.2025-04-22T22-12-26Z
+    command: server /data --console-address :9001
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?run scripts/init_env.py}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?run scripts/init_env.py}
+    volumes: [minio-data:/data]
+  geometry-worker:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.geometry
+    environment:
+      SERVICE_TOKEN: ${SERVICE_TOKEN:?run scripts/init_env.py}
+      GEOMETRY_HOST: 0.0.0.0
+    volumes: [geometry-data:/data]
+  robot-gateway-mock:
+    <<: *platform
+    environment:
+      <<: *env
+      GATEWAY_DATA_DIR: /gateway-data
+    command: [python, -m, uvicorn, "app:app", --app-dir, services/robot-gateway, --host, 0.0.0.0, --port, "8012"]
+    volumes: [gateway-data:/gateway-data]
+  api:
+    <<: *platform
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      minio: {condition: service_started}
+      geometry-worker: {condition: service_started}
+      robot-gateway-mock: {condition: service_started}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+  worker-cpu:
+    <<: *platform
+    command: [celery, -A, services.worker.tasks:app, worker, -l, info, -Q, cpu, --concurrency, "1"]
+    depends_on:
+      api: {condition: service_healthy}
+  web:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.web
+    ports: ["127.0.0.1:8088:80"]
+    depends_on:
+      api: {condition: service_healthy}
+volumes:
+  postgres-data:
+  redis-data:
+  minio-data:
+  geometry-data:
+  gateway-data:
+  api-data:

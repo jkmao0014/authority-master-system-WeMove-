@@ -1,0 +1,4 @@
+-r requirements.txt
+celery==5.5.3
+psycopg[binary]==3.2.9
+boto3==1.43.18

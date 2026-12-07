@@ -1,0 +1,51 @@
+{
+  "schema_version": "block-kit-file@1",
+  "name": "直轨与转弯 · 16块组合示例",
+  "data": {
+    "schema_version": "block-kit@1",
+    "capacity": 16,
+    "description": "支撑 4 块、直轨 6 块、十字轨 1 块、转弯轨 5 块。",
+    "items": [
+      {
+        "definition": {
+          "kind": "catalog",
+          "model_id": "base/base",
+          "model_sha256": "03751c426dd0fc7acb2ad5e1912d7fc4fdd9e7e09ea486ea414c2991d69def86"
+        },
+        "name": "base",
+        "quantity": 4,
+        "thumbnail": "catalog/base-base.png"
+      },
+      {
+        "definition": {
+          "kind": "catalog",
+          "model_id": "edited/2",
+          "model_sha256": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3"
+        },
+        "name": "2",
+        "quantity": 6,
+        "thumbnail": "catalog/edited-2.png"
+      },
+      {
+        "definition": {
+          "kind": "catalog",
+          "model_id": "edited/31",
+          "model_sha256": "f96f678fff4e2afd263d5ac4ddee6370dfb9b69fe78b13b33862998a2628557d"
+        },
+        "name": "31",
+        "quantity": 1,
+        "thumbnail": "catalog/edited-31.png"
+      },
+      {
+        "definition": {
+          "kind": "catalog",
+          "model_id": "edited/5",
+          "model_sha256": "4603b58cb199fb4aa09f3d611bbeb4d5bab48d88fa10c31aa13c445221351fda"
+        },
+        "name": "5",
+        "quantity": 5,
+        "thumbnail": "catalog/edited-5.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": "physical-gnn-2250-deployment-v1",
+  "modelId": "joint-corpus-b9017a20-expanded-compatible-2250",
+  "name": "2250条 · 原多任务物理GNN（三种子等权）",
+  "architecture": "OrderedVisitGNN",
+  "trainingRoutes": 2250,
+  "sourceExperiment": "output/joint-corpus/v1/b9017a20cccb3357",
+  "protocolSHA256": "b9017a20cccb3357d05c1b6df59dae3130d6bf69322305553dfde48450e010d0",
+  "normalizer": "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-normalization.json",
+  "members": [
+    {
+      "seed": 20261027,
+      "selectedStep": 1100,
+      "checkpoint": "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-20261027/selected.pt"
+    },
+    {
+      "seed": 20261028,
+      "selectedStep": 1000,
+      "checkpoint": "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-20261028/selected.pt"
+    },
+    {
+      "seed": 20261029,
+      "selectedStep": 1000,
+      "checkpoint": "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-20261029/selected.pt"
+    }
+  ],
+  "files": {
+    "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-normalization.json": "33c1a129b1e18223dd4c250f40c238daa117cd22303ee8ec3b97a1a8bd19c3b1",
+    "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-20261027/selected.pt": "a0212141e76487434e2d71403cf58b8b84aa1515d48297ad01be43690d33e9a8",
+    "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-20261028/selected.pt": "df703db1f85db51b185eab4b1e67f9f2f2a79adb5eef453298157be4780b9fc1",
+    "output/joint-corpus/v1/b9017a20cccb3357/training/expanded-compatible-20261029/selected.pt": "adfde37dbaff3a1d3495ed03b5f6a6f49c2d0d06156df531d47cfc6e480dedd5",
+    "ml/horizon120_development.py": "03b56e4dd1b66b432c99d094b5fe138a572416d0c6d847fe16e50ddd5daa1364",
+    "ml/horizon120_observed_graph.py": "f3a3190c22d7824dd280bbf7e4c782a650ab197da6ce004705d69cf4f435b6a4",
+    "ml/horizon120_pair_development.py": "b26d69e5fbebd1b8e51e2e053b70499b8709a4dc2fd36e75a2798fa4a57ff849",
+    "ml/interactive_physical_static.py": "4f29d1aac4d8806c9e6efccdd927edc1b1aee401e2a70755b0ae2872f1a2cd16",
+    "ml/joint_corpus_experiment.py": "ac66e75885e9b20f6b24c1723efddc86fffe1218354f0453abeba8a817279060",
+    "ml/unified_physical_graph.py": "9acbb463526f22265b8e4ca1f8c777920d3d1fdb64ce5cb7aee3e0c25fb0f864"
+  },
+  "policy": "all three expanded-compatible selected checkpoints; mean of member P(capture)*max(successful time,0); candidateId tie",
+  "independentlyValidated": false,
+  "evidence": "Historical 359-route evaluation reports individual-seed statistics, not an independent evaluation of this ensemble. No test reopened for deployment.",
+  "trainingRuns": 0,
+  "physicalTrials": 0,
+  "testOpened": false,
+  "formalTrainingEligible": false
+}

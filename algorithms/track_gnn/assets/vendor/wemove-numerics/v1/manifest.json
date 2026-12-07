@@ -1,0 +1,23 @@
+{
+  "version": "rendered-unified-numerics-v1",
+  "parentEngineSHA256": "83eb12e5848f26a16b57a548f94570a225d85d0390e63dc15751f61ff28f9f42",
+  "files": {
+    "marble-sim.mjs": "08d7fcc7a1c832ab71cb4ed867a817e632b6f5adef4f4067b98a10cbede762d9",
+    "rapier.mjs": "b9f252644ebf751f84c598c6c146e62d61b35cca43cedb494de94e0368437ea2"
+  },
+  "settings": {
+    "id": "rendered-unified-numerics-v1",
+    "solver_frequency_hz": 3840,
+    "solver_substeps": 16,
+    "observation_frequency_hz": 240,
+    "solver_iterations": 8,
+    "prediction_distance_m": 0.002,
+    "internal_edges_flags": 152,
+    "coordinate_rebase": false
+  },
+  "physicalMaterialsChanged": false,
+  "gravityChanged": false,
+  "observationAndStopRulesChanged": false,
+  "weightsRetrained": false,
+  "historicalLabelsMigrated": false
+}

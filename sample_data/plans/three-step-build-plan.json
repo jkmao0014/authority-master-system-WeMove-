@@ -1,0 +1,111 @@
+{
+  "execution_mode": "mock",
+  "plan_version": 1,
+  "planner": {
+    "algorithm_version_id": "mock-planner@1.0",
+    "seed": 42
+  },
+  "schema_version": "build-plan@1",
+  "status": "draft",
+  "steps": [
+    {
+      "assembly_instance_id": "i1",
+      "block": {
+        "definition_hash": "ab333d5ecf7cccbf147426a2029018aeb8242cace70bc2b1e4340c52fd85e7e1",
+        "geometry_code": "0190010100110000102911",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "connections": [],
+      "dependencies": [],
+      "step_id": "step_01",
+      "step_index": 0,
+      "target_pose": {
+        "child_frame_id": "planned_i1",
+        "frame_id": "world",
+        "position_m": [
+          -0.06,
+          0.0,
+          0.03
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "tolerance_profile_id": "demo-tolerance@1",
+      "verification_rule": {
+        "type": "mock_pose_and_connection"
+      }
+    },
+    {
+      "assembly_instance_id": "i2",
+      "block": {
+        "definition_hash": "3137fdfc4465e28f5a71aa7db9fb97c01d38b55f2fe18806d2f26b4c314feee0",
+        "geometry_code": "0190010100110000103105",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "connections": [],
+      "dependencies": [
+        "step_01"
+      ],
+      "step_id": "step_02",
+      "step_index": 1,
+      "target_pose": {
+        "child_frame_id": "planned_i2",
+        "frame_id": "world",
+        "position_m": [
+          0.0,
+          0.0,
+          0.03
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "tolerance_profile_id": "demo-tolerance@1",
+      "verification_rule": {
+        "type": "mock_pose_and_connection"
+      }
+    },
+    {
+      "assembly_instance_id": "i3",
+      "block": {
+        "definition_hash": "d0abc4f4438135cc3c15e09c3e47fb0ee340a21c643628454e0f707410c9adbf",
+        "geometry_code": "0190010100110000000188",
+        "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+      },
+      "connections": [],
+      "dependencies": [
+        "step_02"
+      ],
+      "step_id": "step_03",
+      "step_index": 2,
+      "target_pose": {
+        "child_frame_id": "planned_i3",
+        "frame_id": "world",
+        "position_m": [
+          0.06,
+          0.0,
+          0.03
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "tolerance_profile_id": "demo-tolerance@1",
+      "verification_rule": {
+        "type": "mock_pose_and_connection"
+      }
+    }
+  ],
+  "structure_hash": "d33047a231d30c0e4ecfc35455b19239bdf1657765c02925fcf53c50e5536170",
+  "world_frame": "world"
+}

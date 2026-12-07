@@ -1,0 +1,4 @@
+import assert from'node:assert/strict';import{readFileSync}from'node:fs';import{resolve}from'node:path';import{pathToFileURL}from'node:url';import{renderedCatalog}from'./rendered-catalog-v1.mjs';import{sha,stable,PROJECT_ROOT as root}from'./platform-simulation.mjs';
+export const COMPLETION_BUNDLE=resolve(root,'assets/vendor/wemove-completion/v1');
+export function completionManifest(){const m=JSON.parse(readFileSync(resolve(COMPLETION_BUNDLE,'manifest.json')));for(const[f,h]of Object.entries(m.files))assert.equal(sha(readFileSync(resolve(COMPLETION_BUNDLE,f))),h,f);assert.equal(stable(m.basinWitness),stable(renderedCatalog().proof.basin));assert.equal(m.parentEngineSHA256,renderedCatalog().manifest.nativeEngineSHA256);assert.equal(m.dynamicsChanged,false);return m;}
+export async function completionEngine(){completionManifest();return import(pathToFileURL(resolve(COMPLETION_BUNDLE,'marble-sim.mjs')).href);}

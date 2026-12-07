@@ -1,0 +1,162 @@
+{
+  "schema_version": "wemove-physics-bundle@2",
+  "upstream": "wemove-platform 0.5.0 + shared contact profile v2",
+  "scope": "versioned shared browser, worker and training engine; original release, stop policy and meshes; optional read-only step observer",
+  "files": {
+    "apps/web/public/vendor/marble-sim.mjs": {
+      "sha256": "1aa4b8ab7ba7b5d38f929c4d22abf2a42f94104fd780406d0e63fe44779bdf8b",
+      "bytes": 11218,
+      "source": "shared-engine-contact-v2"
+    },
+    "apps/web/public/vendor/rapier.mjs": {
+      "sha256": "b9f252644ebf751f84c598c6c146e62d61b35cca43cedb494de94e0368437ea2",
+      "bytes": 2059628,
+      "source": "apps/web/public/vendor/rapier.mjs"
+    },
+    "packages/compiled/core.cjs": {
+      "sha256": "0beab1d7b7f4eb78f01eaf8e84705900b0ce6cc0773237299f155038806197f6",
+      "bytes": 620325,
+      "source": "packages/compiled/core.cjs"
+    },
+    "services/geometry-worker/track-cli.cjs": {
+      "sha256": "1dff2372a73e45ef59d251057c7e8230097fb43dfa43a6d18868758f4f116665",
+      "bytes": 4608,
+      "source": "services/geometry-worker/track-cli.cjs"
+    },
+    "reference_data/catalog.json": {
+      "sha256": "9ed87a6c7910f7cf14bea16a5ea7cbdc6e56788a10ae902106bb3ea03ddaf119",
+      "bytes": 138431,
+      "source": "reference_data/catalog.json"
+    },
+    "export-catalog.json": {
+      "sha256": "e3a2d9635d7471c901e2e4c23334de12f05439d184be90ccb3a12366621282d7",
+      "bytes": 20122,
+      "source": "original-project/assets/data/motion-design/wemove-export-catalog-v1.json"
+    },
+    "apps/web/public/catalog/base-base.bin": {
+      "sha256": "758a11962d98a0edcc447c60531c9689c883051c2c0755e5092e8f281c23a795",
+      "bytes": 4320,
+      "source": "apps/web/public/catalog/base-base.bin"
+    },
+    "apps/web/public/catalog/edited-2.bin": {
+      "sha256": "359ec7ec146c9d9cf2b260880826794ce006d4718894e46d2813d7f1d69d8e37",
+      "bytes": 16704,
+      "source": "apps/web/public/catalog/edited-2.bin"
+    },
+    "apps/web/public/catalog/edited-3.bin": {
+      "sha256": "f7ead4bc4428fd6a10daf445bd0e935dabbf8b941490de00398150d0e1b2beab",
+      "bytes": 21312,
+      "source": "apps/web/public/catalog/edited-3.bin"
+    },
+    "apps/web/public/catalog/edited-4.bin": {
+      "sha256": "a81786e5f9e065f73da0e8dabea22d3c546531105f3fc649d2a2e02146d81135",
+      "bytes": 28944,
+      "source": "apps/web/public/catalog/edited-4.bin"
+    },
+    "apps/web/public/catalog/edited-5.bin": {
+      "sha256": "f9d11e407b08eef29fd08fb74921ad1c76598baf23bdebf521b8cdcacc8f0b07",
+      "bytes": 106272,
+      "source": "apps/web/public/catalog/edited-5.bin"
+    },
+    "apps/web/public/catalog/edited-6.bin": {
+      "sha256": "8b8224d74b7fa79a3ec8cd24c94a79d3a206028c413c776bf7324622ae971e3d",
+      "bytes": 106272,
+      "source": "apps/web/public/catalog/edited-6.bin"
+    },
+    "apps/web/public/catalog/edited-7.bin": {
+      "sha256": "f5e8bc55269f06dbdb091ac6e3ef73784f847332f396da54c9591e3ff09c51d3",
+      "bytes": 287136,
+      "source": "apps/web/public/catalog/edited-7.bin"
+    },
+    "apps/web/public/catalog/edited-8.bin": {
+      "sha256": "e166e6a84dd6b18f5ab0adf28f8eac6149729f18036b121fe0fa69e647685ae0",
+      "bytes": 292608,
+      "source": "apps/web/public/catalog/edited-8.bin"
+    },
+    "apps/web/public/catalog/edited-9.bin": {
+      "sha256": "d7b4f3fd081556a3be268b59a4c006360756533b25377464fd03cda91463a9f3",
+      "bytes": 201312,
+      "source": "apps/web/public/catalog/edited-9.bin"
+    },
+    "apps/web/public/catalog/edited-10.bin": {
+      "sha256": "463be84277d6e4d5b5fd9698cd4ee9f1f4487f9fd055f74374ed6dbf3c44b094",
+      "bytes": 203040,
+      "source": "apps/web/public/catalog/edited-10.bin"
+    },
+    "apps/web/public/catalog/edited-11.bin": {
+      "sha256": "989d13b0685ed968175190080526ee4e46c4039ebc5ac950f9d118e11a37b730",
+      "bytes": 184032,
+      "source": "apps/web/public/catalog/edited-11.bin"
+    },
+    "apps/web/public/catalog/edited-MK.bin": {
+      "sha256": "53447a18719d564a0553259c1e984718f1ad99c478a14be644dfd2e81a8e4d40",
+      "bytes": 37440,
+      "source": "apps/web/public/catalog/edited-MK.bin"
+    },
+    "physics-profile.json": {
+      "sha256": "e56e79237c03f769cb3cdafc03e14d2030206995a4642fcc7b50f82dd29efc0d",
+      "bytes": 635,
+      "source": "shared PHYSICS_PROFILE export"
+    }
+  },
+  "modelSources": {
+    "1.glb": "03751c426dd0fc7acb2ad5e1912d7fc4fdd9e7e09ea486ea414c2991d69def86",
+    "2.glb": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3",
+    "3.glb": "e4eb9e5255cc1dd38197ed21e43c16e730713cc012388556116a989b8405cc61",
+    "4.glb": "6a1e49ffd60f357b1c5c3ff38a56a07e20c6ab66f65496b41faa780c20b63bf4",
+    "5.glb": "4603b58cb199fb4aa09f3d611bbeb4d5bab48d88fa10c31aa13c445221351fda",
+    "6.glb": "8517e8b7876613fad7ed1960515ed53cb76037721044d487545d0088b39ef299",
+    "7.glb": "79d253b364b4bc675ea74993b62ee857008409a9ec243a4a92f39824af7a11ce",
+    "8.glb": "76aedabbdec24289d74817884aa4ee3f1a1d5ff5eff952bc28c2f387ca4bc2b3",
+    "9.glb": "39fecf7d213fa072a33c6efcb6ffc5e327086a8827f748a8eac83b092d20582b",
+    "10.glb": "7a10d79d762990d2ef7daff72b01191ed35b56a0554ac9be3291c2ce93b447d6",
+    "11.glb": "f65f87f335adf8ffe0999b1f89fe72e3aeca16e781172c85623b7a54d6e3fd39",
+    "MK.glb": "db1e6cf937b981767e8b350353250348eb921d65544b3a89d431ce960fce464a"
+  },
+  "gravity_mps2": [
+    0,
+    0,
+    -9.81
+  ],
+  "time_step_s": 0.004166666666666667,
+  "defaultBall": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.26,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "physicsProfile": {
+    "id": "gnn-unified-contact-v2",
+    "gravity_mps2": [
+      0,
+      0,
+      -9.81
+    ],
+    "time_step_s": 0.004166666666666667,
+    "solver_iterations": 8,
+    "allowed_linear_error_m": 0.00005,
+    "contact_frequency": 300,
+    "prediction_distance_m": 0.002,
+    "internal_edges_flags": 152,
+    "internal_edges_models": [
+      "edited/5",
+      "edited/6",
+      "edited/7",
+      "edited/8",
+      "edited/9",
+      "edited/10",
+      "edited/11"
+    ],
+    "linear_damping": 0.005,
+    "angular_damping": 0.04,
+    "density_kgpm3": 7800,
+    "recommended_ball": {
+      "radius_m": 0.008,
+      "initial_speed_mps": 0.75,
+      "friction": 0.2,
+      "restitution": 0.05
+    }
+  },
+  "parentManifestSHA256": "b6d3ed8513542b811fcb1ddee7490855be5d67072ccf7cbd49706c55e6e9fa6a",
+  "generatorSHA256": "e225ba4ab247e8776d9a1c5e6cdc3373ad097a7c2d6541acdeb7bcdf85c02fc1"
+}

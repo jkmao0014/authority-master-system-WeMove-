@@ -1,0 +1,9 @@
+{
+  "bytes": 16052,
+  "comparison_to_compressed_mesh": "not_measured",
+  "contains_mesh_or_pixels": false,
+  "definitions": 3,
+  "format": "compact UTF-8 JSON",
+  "includes_rule_or_texture_bytes": false,
+  "instances": 100
+}

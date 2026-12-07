@@ -1,0 +1,162 @@
+{
+  "schema_version": "wemove-track-scheme@1",
+  "scheme_id": "",
+  "name": "五层竖直通孔",
+  "category": "multilevel",
+  "revision": 1,
+  "world_frame": "world",
+  "unit": "m",
+  "definitions": {
+    "shaft": {
+      "kind": "code",
+      "geometry_code": "0190020100110000002163",
+      "rule_sha256": "d96c71d76a3866c7133510af584d56ecf4effbb3d3e3b72e5252edb77a499555"
+    }
+  },
+  "instances": [
+    {
+      "id": "shaft1",
+      "definition_ref": "shaft",
+      "position_m": [
+        0,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "shaft2",
+      "definition_ref": "shaft",
+      "position_m": [
+        0,
+        0,
+        0.072
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "shaft3",
+      "definition_ref": "shaft",
+      "position_m": [
+        0,
+        0,
+        0.12
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "shaft4",
+      "definition_ref": "shaft",
+      "position_m": [
+        0,
+        0,
+        0.168
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "shaft5",
+      "definition_ref": "shaft",
+      "position_m": [
+        0,
+        0,
+        0.216
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "build_order": [
+    "shaft1",
+    "shaft2",
+    "shaft3",
+    "shaft4",
+    "shaft5"
+  ],
+  "start": {
+    "instance_id": "shaft5",
+    "port_id": "pair-21:21"
+  },
+  "finish": {
+    "instance_id": "shaft1",
+    "port_id": "pair-21:0"
+  },
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "connections": [
+    {
+      "source": {
+        "instance_id": "shaft2",
+        "port_id": "pair-21:0"
+      },
+      "target": {
+        "instance_id": "shaft1",
+        "port_id": "pair-21:21"
+      },
+      "distance_m": 6.938893903907228e-18
+    },
+    {
+      "source": {
+        "instance_id": "shaft3",
+        "port_id": "pair-21:0"
+      },
+      "target": {
+        "instance_id": "shaft2",
+        "port_id": "pair-21:21"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "shaft4",
+        "port_id": "pair-21:0"
+      },
+      "target": {
+        "instance_id": "shaft3",
+        "port_id": "pair-21:21"
+      },
+      "distance_m": 2.7755575615628914e-17
+    },
+    {
+      "source": {
+        "instance_id": "shaft5",
+        "port_id": "pair-21:0"
+      },
+      "target": {
+        "instance_id": "shaft4",
+        "port_id": "pair-21:21"
+      },
+      "distance_m": 0
+    }
+  ],
+  "description": "五块参数化通孔积木竖直堆叠；滚珠从顶层零初速度释放。",
+  "example_id": "tower-five"
+}

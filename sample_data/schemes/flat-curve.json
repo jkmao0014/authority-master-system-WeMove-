@@ -1,0 +1,200 @@
+{
+  "schema_version": "wemove-track-scheme@1",
+  "scheme_id": "",
+  "name": "五块平放转弯轨道",
+  "category": "curve",
+  "revision": 1,
+  "world_frame": "world",
+  "unit": "m",
+  "definitions": {
+    "edited/2": {
+      "kind": "catalog",
+      "model_id": "edited/2",
+      "model_sha256": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3"
+    },
+    "edited/5": {
+      "kind": "catalog",
+      "model_id": "edited/5",
+      "model_sha256": "4603b58cb199fb4aa09f3d611bbeb4d5bab48d88fa10c31aa13c445221351fda"
+    }
+  },
+  "instances": [
+    {
+      "id": "c1",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0.096,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "c2",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0.048,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "c3",
+      "definition_ref": "edited/5",
+      "position_m": [
+        0,
+        0,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "c4",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0,
+        -0.048,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "c5",
+      "definition_ref": "edited/2",
+      "position_m": [
+        0,
+        -0.096,
+        0.024
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    }
+  ],
+  "build_order": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+  ],
+  "start": {
+    "instance_id": "c1",
+    "port_id": "x+:2"
+  },
+  "finish": {
+    "instance_id": "c5",
+    "port_id": "x-:2"
+  },
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.4,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "connections": [
+    {
+      "source": {
+        "instance_id": "c2",
+        "port_id": "x+:1"
+      },
+      "target": {
+        "instance_id": "c1",
+        "port_id": "x-:1"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "c2",
+        "port_id": "x+:2"
+      },
+      "target": {
+        "instance_id": "c1",
+        "port_id": "x-:2"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "c3",
+        "port_id": "x+:1"
+      },
+      "target": {
+        "instance_id": "c2",
+        "port_id": "x-:1"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "c3",
+        "port_id": "x+:2"
+      },
+      "target": {
+        "instance_id": "c2",
+        "port_id": "x-:2"
+      },
+      "distance_m": 0
+    },
+    {
+      "source": {
+        "instance_id": "c4",
+        "port_id": "x+:2"
+      },
+      "target": {
+        "instance_id": "c3",
+        "port_id": "y-:1"
+      },
+      "distance_m": 3.469446951953614e-18
+    },
+    {
+      "source": {
+        "instance_id": "c5",
+        "port_id": "x+:1"
+      },
+      "target": {
+        "instance_id": "c4",
+        "port_id": "x-:1"
+      },
+      "distance_m": 6.938893903907228e-18
+    },
+    {
+      "source": {
+        "instance_id": "c5",
+        "port_id": "x+:2"
+      },
+      "target": {
+        "instance_id": "c4",
+        "port_id": "x-:2"
+      },
+      "distance_m": 6.938893903907228e-18
+    }
+  ],
+  "description": "直轨与弯轨组合，转向积木旋转 90°，所有积木底面落地。",
+  "example_id": "flat-curve"
+}

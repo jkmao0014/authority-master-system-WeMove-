@@ -1,0 +1,19 @@
+{
+  "version": "rendered-live-hybrid-deployment-v1",
+  "modelId": "rendered-kit16-hybrid-v2-search-v3-retention",
+  "displayName": "最新：第二轮逐步搜索＋第三轮候选评分",
+  "deployed": true,
+  "directory": "output/rendered-live-deployment/v1/a3bc293f-ca72-40ba-b72c-2002a3383815",
+  "deploymentSHA256": "ebedf815507ad1c9a4f5e3a4afb31a0ba8eebf0eea60731cb09cb351b87a54fe",
+  "ball": {
+    "radius_m": 0.008,
+    "initial_speed_mps": 0.85,
+    "friction": 0.2,
+    "restitution": 0.05
+  },
+  "validatedLayers": [
+    1
+  ],
+  "trainingPerformed": false,
+  "weightsChanged": false
+}

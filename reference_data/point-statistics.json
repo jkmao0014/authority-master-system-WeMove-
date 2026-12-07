@@ -1,0 +1,6238 @@
+{
+  "schema_version": "native-point-audit@1",
+  "source_file": "src/editor.js",
+  "source_sha256": "d96c71d76a3866c7133510af584d56ecf4effbb3d3e3b72e5252edb77a499555",
+  "coordinate_frame": "block_native",
+  "unit": "mm",
+  "bodies": [
+    {
+      "body": "full",
+      "source_sha256": "d96c71d76a3866c7133510af584d56ecf4effbb3d3e3b72e5252edb77a499555",
+      "indices": 127,
+      "index_min": 0,
+      "index_max": 126,
+      "display_positions": 127,
+      "cut_positions": 91,
+      "duplicate_indices": 0,
+      "same_face_duplicate_groups": 0,
+      "shared_edge_groups": 36,
+      "shared_corner_groups": 0,
+      "special_indices": [
+        126
+      ],
+      "coincident_groups": [
+        {
+          "cut_mm": [
+            0,
+            -24,
+            24
+          ],
+          "indices": [
+            2,
+            47
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              0,
+              -24,
+              22
+            ],
+            [
+              0,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            -24,
+            -24
+          ],
+          "indices": [
+            4,
+            68
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              0,
+              -24,
+              -22
+            ],
+            [
+              0,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            -24,
+            24
+          ],
+          "indices": [
+            7,
+            42
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              12,
+              -24,
+              22
+            ],
+            [
+              12,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            -24,
+            -24
+          ],
+          "indices": [
+            9,
+            63
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              12,
+              -24,
+              -22
+            ],
+            [
+              12,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            0
+          ],
+          "indices": [
+            10,
+            89
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              0
+            ],
+            [
+              24,
+              -22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            12
+          ],
+          "indices": [
+            11,
+            84
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              12
+            ],
+            [
+              24,
+              -22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            -12
+          ],
+          "indices": [
+            12,
+            94
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              -12
+            ],
+            [
+              24,
+              -22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            -24,
+            24
+          ],
+          "indices": [
+            15,
+            52
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              -12,
+              -24,
+              22
+            ],
+            [
+              -12,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            -24,
+            -24
+          ],
+          "indices": [
+            17,
+            73
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              -12,
+              -24,
+              -22
+            ],
+            [
+              -12,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            0
+          ],
+          "indices": [
+            18,
+            110
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              0
+            ],
+            [
+              -24,
+              -22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            12
+          ],
+          "indices": [
+            19,
+            105
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              12
+            ],
+            [
+              -24,
+              -22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            -12
+          ],
+          "indices": [
+            20,
+            115
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              -12
+            ],
+            [
+              -24,
+              -22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            24,
+            24
+          ],
+          "indices": [
+            23,
+            51
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              0,
+              24,
+              22
+            ],
+            [
+              0,
+              22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            24,
+            -24
+          ],
+          "indices": [
+            25,
+            72
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              0,
+              24,
+              -22
+            ],
+            [
+              0,
+              22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            24,
+            24
+          ],
+          "indices": [
+            28,
+            46
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              12,
+              24,
+              22
+            ],
+            [
+              12,
+              22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            24,
+            -24
+          ],
+          "indices": [
+            30,
+            67
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              12,
+              24,
+              -22
+            ],
+            [
+              12,
+              22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            24,
+            0
+          ],
+          "indices": [
+            31,
+            93
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              24,
+              0
+            ],
+            [
+              24,
+              22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            24,
+            12
+          ],
+          "indices": [
+            32,
+            88
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              24,
+              12
+            ],
+            [
+              24,
+              22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            24,
+            -12
+          ],
+          "indices": [
+            33,
+            98
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              24,
+              -12
+            ],
+            [
+              24,
+              22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            24,
+            24
+          ],
+          "indices": [
+            36,
+            56
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              -12,
+              24,
+              22
+            ],
+            [
+              -12,
+              22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            24,
+            -24
+          ],
+          "indices": [
+            38,
+            77
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              -12,
+              24,
+              -22
+            ],
+            [
+              -12,
+              22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            24,
+            0
+          ],
+          "indices": [
+            39,
+            114
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              24,
+              0
+            ],
+            [
+              -24,
+              22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            24,
+            12
+          ],
+          "indices": [
+            40,
+            109
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              24,
+              12
+            ],
+            [
+              -24,
+              22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            24,
+            -12
+          ],
+          "indices": [
+            41,
+            119
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              24,
+              -12
+            ],
+            [
+              -24,
+              22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -12,
+            24
+          ],
+          "indices": [
+            57,
+            99
+          ],
+          "faces": [
+            "y-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -12,
+              24
+            ],
+            [
+              24,
+              -12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            0,
+            24
+          ],
+          "indices": [
+            58,
+            100
+          ],
+          "faces": [
+            "y-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              0,
+              24
+            ],
+            [
+              24,
+              0,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            12,
+            24
+          ],
+          "indices": [
+            59,
+            101
+          ],
+          "faces": [
+            "y-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              12,
+              24
+            ],
+            [
+              24,
+              12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -12,
+            24
+          ],
+          "indices": [
+            60,
+            120
+          ],
+          "faces": [
+            "y-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -12,
+              24
+            ],
+            [
+              -24,
+              -12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            0,
+            24
+          ],
+          "indices": [
+            61,
+            121
+          ],
+          "faces": [
+            "y-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              0,
+              24
+            ],
+            [
+              -24,
+              0,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            12,
+            24
+          ],
+          "indices": [
+            62,
+            122
+          ],
+          "faces": [
+            "y-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              12,
+              24
+            ],
+            [
+              -24,
+              12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -12,
+            -24
+          ],
+          "indices": [
+            78,
+            102
+          ],
+          "faces": [
+            "y+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -12,
+              -24
+            ],
+            [
+              24,
+              -12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            0,
+            -24
+          ],
+          "indices": [
+            79,
+            103
+          ],
+          "faces": [
+            "y+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              0,
+              -24
+            ],
+            [
+              24,
+              0,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            12,
+            -24
+          ],
+          "indices": [
+            80,
+            104
+          ],
+          "faces": [
+            "y+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              12,
+              -24
+            ],
+            [
+              24,
+              12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -12,
+            -24
+          ],
+          "indices": [
+            81,
+            123
+          ],
+          "faces": [
+            "y+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -12,
+              -24
+            ],
+            [
+              -24,
+              -12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            0,
+            -24
+          ],
+          "indices": [
+            82,
+            124
+          ],
+          "faces": [
+            "y+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              0,
+              -24
+            ],
+            [
+              -24,
+              0,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            12,
+            -24
+          ],
+          "indices": [
+            83,
+            125
+          ],
+          "faces": [
+            "y+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              12,
+              -24
+            ],
+            [
+              -24,
+              12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=-24",
+          "classification": "shared_edge"
+        }
+      ],
+      "shared_edges": [
+        {
+          "edge_id": "y=-24;z=24",
+          "groups": [
+            [
+              2,
+              47
+            ],
+            [
+              7,
+              42
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=-24;z=-24",
+          "groups": [
+            [
+              4,
+              68
+            ],
+            [
+              9,
+              63
+            ],
+            [
+              17,
+              73
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;y=-24",
+          "groups": [
+            [
+              10,
+              89
+            ],
+            [
+              11,
+              84
+            ],
+            [
+              12,
+              94
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;y=-24",
+          "groups": [
+            [
+              18,
+              110
+            ],
+            [
+              19,
+              105
+            ],
+            [
+              20,
+              115
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=24;z=24",
+          "groups": [
+            [
+              23,
+              51
+            ],
+            [
+              28,
+              46
+            ],
+            [
+              36,
+              56
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=24;z=-24",
+          "groups": [
+            [
+              25,
+              72
+            ],
+            [
+              30,
+              67
+            ],
+            [
+              38,
+              77
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;y=24",
+          "groups": [
+            [
+              31,
+              93
+            ],
+            [
+              32,
+              88
+            ],
+            [
+              33,
+              98
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;y=24",
+          "groups": [
+            [
+              39,
+              114
+            ],
+            [
+              40,
+              109
+            ],
+            [
+              41,
+              119
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;z=24",
+          "groups": [
+            [
+              57,
+              99
+            ],
+            [
+              58,
+              100
+            ],
+            [
+              59,
+              101
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;z=24",
+          "groups": [
+            [
+              60,
+              120
+            ],
+            [
+              61,
+              121
+            ],
+            [
+              62,
+              122
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;z=-24",
+          "groups": [
+            [
+              78,
+              102
+            ],
+            [
+              79,
+              103
+            ],
+            [
+              80,
+              104
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;z=-24",
+          "groups": [
+            [
+              81,
+              123
+            ],
+            [
+              82,
+              124
+            ],
+            [
+              83,
+              125
+            ]
+          ],
+          "count": 3
+        }
+      ],
+      "faces": [
+        {
+          "id": "z+",
+          "label": "上表面 / +Z",
+          "count": 22
+        },
+        {
+          "id": "z-",
+          "label": "下表面 / −Z",
+          "count": 21
+        },
+        {
+          "id": "x+",
+          "label": "右表面 / +X",
+          "count": 21
+        },
+        {
+          "id": "x-",
+          "label": "左表面 / −X",
+          "count": 21
+        },
+        {
+          "id": "y+",
+          "label": "后表面 / +Y",
+          "count": 21
+        },
+        {
+          "id": "y-",
+          "label": "前表面 / −Y",
+          "count": 21
+        }
+      ],
+      "source_generator_match": true
+    },
+    {
+      "body": "threequater",
+      "source_sha256": "d96c71d76a3866c7133510af584d56ecf4effbb3d3e3b72e5252edb77a499555",
+      "indices": 107,
+      "index_min": 0,
+      "index_max": 106,
+      "display_positions": 107,
+      "cut_positions": 75,
+      "duplicate_indices": 0,
+      "same_face_duplicate_groups": 0,
+      "shared_edge_groups": 32,
+      "shared_corner_groups": 0,
+      "special_indices": [
+        106
+      ],
+      "coincident_groups": [
+        {
+          "cut_mm": [
+            0,
+            -24,
+            24
+          ],
+          "indices": [
+            2,
+            46
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              0,
+              -24,
+              22
+            ],
+            [
+              0,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            -24,
+            -24
+          ],
+          "indices": [
+            4,
+            62
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              0,
+              -24,
+              -22
+            ],
+            [
+              0,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            -24,
+            24
+          ],
+          "indices": [
+            7,
+            42
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              12,
+              -24,
+              22
+            ],
+            [
+              12,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            -24,
+            -24
+          ],
+          "indices": [
+            9,
+            58
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              12,
+              -24,
+              -22
+            ],
+            [
+              12,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            0
+          ],
+          "indices": [
+            10,
+            78
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              0
+            ],
+            [
+              24,
+              -22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            12
+          ],
+          "indices": [
+            11,
+            74
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              12
+            ],
+            [
+              24,
+              -22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            -12
+          ],
+          "indices": [
+            12,
+            82
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              -12
+            ],
+            [
+              24,
+              -22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            -24,
+            24
+          ],
+          "indices": [
+            15,
+            50
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              -12,
+              -24,
+              22
+            ],
+            [
+              -12,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            -24,
+            -24
+          ],
+          "indices": [
+            17,
+            66
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              -12,
+              -24,
+              -22
+            ],
+            [
+              -12,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            0
+          ],
+          "indices": [
+            18,
+            94
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              0
+            ],
+            [
+              -24,
+              -22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            12
+          ],
+          "indices": [
+            19,
+            90
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              12
+            ],
+            [
+              -24,
+              -22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            -12
+          ],
+          "indices": [
+            20,
+            98
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              -12
+            ],
+            [
+              -24,
+              -22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            12,
+            24
+          ],
+          "indices": [
+            23,
+            49
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              0,
+              12,
+              22
+            ],
+            [
+              0,
+              10,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=12;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            12,
+            -24
+          ],
+          "indices": [
+            25,
+            65
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              0,
+              12,
+              -22
+            ],
+            [
+              0,
+              10,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=12;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            12,
+            24
+          ],
+          "indices": [
+            28,
+            45
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              12,
+              12,
+              22
+            ],
+            [
+              12,
+              10,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=12;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            12,
+            -24
+          ],
+          "indices": [
+            30,
+            61
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              12,
+              12,
+              -22
+            ],
+            [
+              12,
+              10,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=12;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            12,
+            0
+          ],
+          "indices": [
+            31,
+            81
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              12,
+              0
+            ],
+            [
+              24,
+              10,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=12",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            12,
+            12
+          ],
+          "indices": [
+            32,
+            77
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              12,
+              12
+            ],
+            [
+              24,
+              10,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=12",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            12,
+            -12
+          ],
+          "indices": [
+            33,
+            85
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              12,
+              -12
+            ],
+            [
+              24,
+              10,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=12",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            12,
+            24
+          ],
+          "indices": [
+            36,
+            53
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              -12,
+              12,
+              22
+            ],
+            [
+              -12,
+              10,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=12;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            12,
+            -24
+          ],
+          "indices": [
+            38,
+            69
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              -12,
+              12,
+              -22
+            ],
+            [
+              -12,
+              10,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=12;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            12,
+            0
+          ],
+          "indices": [
+            39,
+            97
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              12,
+              0
+            ],
+            [
+              -24,
+              10,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=12",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            12,
+            12
+          ],
+          "indices": [
+            40,
+            93
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              12,
+              12
+            ],
+            [
+              -24,
+              10,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=12",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            12,
+            -12
+          ],
+          "indices": [
+            41,
+            101
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              12,
+              -12
+            ],
+            [
+              -24,
+              10,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=12",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -12,
+            24
+          ],
+          "indices": [
+            54,
+            86
+          ],
+          "faces": [
+            "y-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -12,
+              24
+            ],
+            [
+              24,
+              -12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            0,
+            24
+          ],
+          "indices": [
+            55,
+            87
+          ],
+          "faces": [
+            "y-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              0,
+              24
+            ],
+            [
+              24,
+              0,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -12,
+            24
+          ],
+          "indices": [
+            56,
+            102
+          ],
+          "faces": [
+            "y-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -12,
+              24
+            ],
+            [
+              -24,
+              -12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            0,
+            24
+          ],
+          "indices": [
+            57,
+            103
+          ],
+          "faces": [
+            "y-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              0,
+              24
+            ],
+            [
+              -24,
+              0,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -12,
+            -24
+          ],
+          "indices": [
+            70,
+            88
+          ],
+          "faces": [
+            "y+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -12,
+              -24
+            ],
+            [
+              24,
+              -12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            0,
+            -24
+          ],
+          "indices": [
+            71,
+            89
+          ],
+          "faces": [
+            "y+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              0,
+              -24
+            ],
+            [
+              24,
+              0,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -12,
+            -24
+          ],
+          "indices": [
+            72,
+            104
+          ],
+          "faces": [
+            "y+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -12,
+              -24
+            ],
+            [
+              -24,
+              -12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            0,
+            -24
+          ],
+          "indices": [
+            73,
+            105
+          ],
+          "faces": [
+            "y+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              0,
+              -24
+            ],
+            [
+              -24,
+              0,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=-24",
+          "classification": "shared_edge"
+        }
+      ],
+      "shared_edges": [
+        {
+          "edge_id": "y=-24;z=24",
+          "groups": [
+            [
+              2,
+              46
+            ],
+            [
+              7,
+              42
+            ],
+            [
+              15,
+              50
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=-24;z=-24",
+          "groups": [
+            [
+              4,
+              62
+            ],
+            [
+              9,
+              58
+            ],
+            [
+              17,
+              66
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;y=-24",
+          "groups": [
+            [
+              10,
+              78
+            ],
+            [
+              11,
+              74
+            ],
+            [
+              12,
+              82
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;y=-24",
+          "groups": [
+            [
+              18,
+              94
+            ],
+            [
+              19,
+              90
+            ],
+            [
+              20,
+              98
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=12;z=24",
+          "groups": [
+            [
+              23,
+              49
+            ],
+            [
+              28,
+              45
+            ],
+            [
+              36,
+              53
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=12;z=-24",
+          "groups": [
+            [
+              25,
+              65
+            ],
+            [
+              30,
+              61
+            ],
+            [
+              38,
+              69
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;y=12",
+          "groups": [
+            [
+              31,
+              81
+            ],
+            [
+              32,
+              77
+            ],
+            [
+              33,
+              85
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;y=12",
+          "groups": [
+            [
+              39,
+              97
+            ],
+            [
+              40,
+              93
+            ],
+            [
+              41,
+              101
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;z=24",
+          "groups": [
+            [
+              54,
+              86
+            ],
+            [
+              55,
+              87
+            ]
+          ],
+          "count": 2
+        },
+        {
+          "edge_id": "x=-24;z=24",
+          "groups": [
+            [
+              56,
+              102
+            ],
+            [
+              57,
+              103
+            ]
+          ],
+          "count": 2
+        },
+        {
+          "edge_id": "x=24;z=-24",
+          "groups": [
+            [
+              70,
+              88
+            ],
+            [
+              71,
+              89
+            ]
+          ],
+          "count": 2
+        },
+        {
+          "edge_id": "x=-24;z=-24",
+          "groups": [
+            [
+              72,
+              104
+            ],
+            [
+              73,
+              105
+            ]
+          ],
+          "count": 2
+        }
+      ],
+      "faces": [
+        {
+          "id": "z+",
+          "label": "上表面 / +Z",
+          "count": 22
+        },
+        {
+          "id": "z-",
+          "label": "下表面 / −Z",
+          "count": 21
+        },
+        {
+          "id": "x+",
+          "label": "右表面 / +X",
+          "count": 16
+        },
+        {
+          "id": "x-",
+          "label": "左表面 / −X",
+          "count": 16
+        },
+        {
+          "id": "y+",
+          "label": "后表面 / +Y",
+          "count": 16
+        },
+        {
+          "id": "y-",
+          "label": "前表面 / −Y",
+          "count": 16
+        }
+      ],
+      "source_generator_match": true
+    },
+    {
+      "body": "half",
+      "source_sha256": "d96c71d76a3866c7133510af584d56ecf4effbb3d3e3b72e5252edb77a499555",
+      "indices": 86,
+      "index_min": 0,
+      "index_max": 85,
+      "display_positions": 86,
+      "cut_positions": 58,
+      "duplicate_indices": 0,
+      "same_face_duplicate_groups": 0,
+      "shared_edge_groups": 28,
+      "shared_corner_groups": 0,
+      "special_indices": [],
+      "coincident_groups": [
+        {
+          "cut_mm": [
+            0,
+            -24,
+            24
+          ],
+          "indices": [
+            2,
+            45
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              0,
+              -24,
+              22
+            ],
+            [
+              0,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            -24,
+            -24
+          ],
+          "indices": [
+            4,
+            56
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              0,
+              -24,
+              -22
+            ],
+            [
+              0,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            -24,
+            24
+          ],
+          "indices": [
+            7,
+            42
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              12,
+              -24,
+              22
+            ],
+            [
+              12,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            -24,
+            -24
+          ],
+          "indices": [
+            9,
+            53
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              12,
+              -24,
+              -22
+            ],
+            [
+              12,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            0
+          ],
+          "indices": [
+            10,
+            67
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              0
+            ],
+            [
+              24,
+              -22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            12
+          ],
+          "indices": [
+            11,
+            64
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              12
+            ],
+            [
+              24,
+              -22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -24,
+            -12
+          ],
+          "indices": [
+            12,
+            70
+          ],
+          "faces": [
+            "z-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -24,
+              -12
+            ],
+            [
+              24,
+              -22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            -24,
+            24
+          ],
+          "indices": [
+            15,
+            48
+          ],
+          "faces": [
+            "z-",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              -12,
+              -24,
+              22
+            ],
+            [
+              -12,
+              -22,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            -24,
+            -24
+          ],
+          "indices": [
+            17,
+            59
+          ],
+          "faces": [
+            "z-",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              -12,
+              -24,
+              -22
+            ],
+            [
+              -12,
+              -22,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=-24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            0
+          ],
+          "indices": [
+            18,
+            78
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              0
+            ],
+            [
+              -24,
+              -22,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            12
+          ],
+          "indices": [
+            19,
+            75
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              12
+            ],
+            [
+              -24,
+              -22,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -24,
+            -12
+          ],
+          "indices": [
+            20,
+            81
+          ],
+          "faces": [
+            "z-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -24,
+              -12
+            ],
+            [
+              -24,
+              -22,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            0,
+            24
+          ],
+          "indices": [
+            23,
+            47
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              0,
+              0,
+              22
+            ],
+            [
+              0,
+              -2,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=0;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            0,
+            0,
+            -24
+          ],
+          "indices": [
+            25,
+            58
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              0,
+              0,
+              -22
+            ],
+            [
+              0,
+              -2,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=0;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            0,
+            24
+          ],
+          "indices": [
+            28,
+            44
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              12,
+              0,
+              22
+            ],
+            [
+              12,
+              -2,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=0;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            12,
+            0,
+            -24
+          ],
+          "indices": [
+            30,
+            55
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              12,
+              0,
+              -22
+            ],
+            [
+              12,
+              -2,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=0;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            0,
+            0
+          ],
+          "indices": [
+            31,
+            69
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              0,
+              0
+            ],
+            [
+              24,
+              -2,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=0",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            0,
+            12
+          ],
+          "indices": [
+            32,
+            66
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              0,
+              12
+            ],
+            [
+              24,
+              -2,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=0",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            0,
+            -12
+          ],
+          "indices": [
+            33,
+            72
+          ],
+          "faces": [
+            "z+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              0,
+              -12
+            ],
+            [
+              24,
+              -2,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=24;y=0",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            0,
+            24
+          ],
+          "indices": [
+            36,
+            50
+          ],
+          "faces": [
+            "z+",
+            "y-"
+          ],
+          "display_mm": [
+            [
+              -12,
+              0,
+              22
+            ],
+            [
+              -12,
+              -2,
+              24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=0;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -12,
+            0,
+            -24
+          ],
+          "indices": [
+            38,
+            61
+          ],
+          "faces": [
+            "z+",
+            "y+"
+          ],
+          "display_mm": [
+            [
+              -12,
+              0,
+              -22
+            ],
+            [
+              -12,
+              -2,
+              -24
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "boundary_axes": [
+            1,
+            2
+          ],
+          "edge_id": "y=0;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            0,
+            0
+          ],
+          "indices": [
+            39,
+            80
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              0,
+              0
+            ],
+            [
+              -24,
+              -2,
+              0
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=0",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            0,
+            12
+          ],
+          "indices": [
+            40,
+            77
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              0,
+              12
+            ],
+            [
+              -24,
+              -2,
+              12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=0",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            0,
+            -12
+          ],
+          "indices": [
+            41,
+            83
+          ],
+          "faces": [
+            "z+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              0,
+              -12
+            ],
+            [
+              -24,
+              -2,
+              -12
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            1
+          ],
+          "edge_id": "x=-24;y=0",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -12,
+            24
+          ],
+          "indices": [
+            51,
+            73
+          ],
+          "faces": [
+            "y-",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -12,
+              24
+            ],
+            [
+              24,
+              -12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -12,
+            24
+          ],
+          "indices": [
+            52,
+            84
+          ],
+          "faces": [
+            "y-",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -12,
+              24
+            ],
+            [
+              -24,
+              -12,
+              22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            24,
+            -12,
+            -24
+          ],
+          "indices": [
+            62,
+            74
+          ],
+          "faces": [
+            "y+",
+            "x+"
+          ],
+          "display_mm": [
+            [
+              22,
+              -12,
+              -24
+            ],
+            [
+              24,
+              -12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=24;z=-24",
+          "classification": "shared_edge"
+        },
+        {
+          "cut_mm": [
+            -24,
+            -12,
+            -24
+          ],
+          "indices": [
+            63,
+            85
+          ],
+          "faces": [
+            "y+",
+            "x-"
+          ],
+          "display_mm": [
+            [
+              -22,
+              -12,
+              -24
+            ],
+            [
+              -24,
+              -12,
+              -22
+            ]
+          ],
+          "cut_normals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "surface_normals": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "boundary_axes": [
+            0,
+            2
+          ],
+          "edge_id": "x=-24;z=-24",
+          "classification": "shared_edge"
+        }
+      ],
+      "shared_edges": [
+        {
+          "edge_id": "y=-24;z=24",
+          "groups": [
+            [
+              2,
+              45
+            ],
+            [
+              7,
+              42
+            ],
+            [
+              15,
+              48
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=-24;z=-24",
+          "groups": [
+            [
+              4,
+              56
+            ],
+            [
+              9,
+              53
+            ],
+            [
+              17,
+              59
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;y=-24",
+          "groups": [
+            [
+              10,
+              67
+            ],
+            [
+              11,
+              64
+            ],
+            [
+              12,
+              70
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;y=-24",
+          "groups": [
+            [
+              18,
+              78
+            ],
+            [
+              19,
+              75
+            ],
+            [
+              20,
+              81
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=0;z=24",
+          "groups": [
+            [
+              23,
+              47
+            ],
+            [
+              28,
+              44
+            ],
+            [
+              36,
+              50
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "y=0;z=-24",
+          "groups": [
+            [
+              25,
+              58
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              38,
+              61
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;y=0",
+          "groups": [
+            [
+              31,
+              69
+            ],
+            [
+              32,
+              66
+            ],
+            [
+              33,
+              72
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=-24;y=0",
+          "groups": [
+            [
+              39,
+              80
+            ],
+            [
+              40,
+              77
+            ],
+            [
+              41,
+              83
+            ]
+          ],
+          "count": 3
+        },
+        {
+          "edge_id": "x=24;z=24",
+          "groups": [
+            [
+              51,
+              73
+            ]
+          ],
+          "count": 1
+        },
+        {
+          "edge_id": "x=-24;z=24",
+          "groups": [
+            [
+              52,
+              84
+            ]
+          ],
+          "count": 1
+        },
+        {
+          "edge_id": "x=24;z=-24",
+          "groups": [
+            [
+              62,
+              74
+            ]
+          ],
+          "count": 1
+        },
+        {
+          "edge_id": "x=-24;z=-24",
+          "groups": [
+            [
+              63,
+              85
+            ]
+          ],
+          "count": 1
+        }
+      ],
+      "faces": [
+        {
+          "id": "z+",
+          "label": "上表面 / +Z",
+          "count": 21
+        },
+        {
+          "id": "z-",
+          "label": "下表面 / −Z",
+          "count": 21
+        },
+        {
+          "id": "x+",
+          "label": "右表面 / +X",
+          "count": 11
+        },
+        {
+          "id": "x-",
+          "label": "左表面 / −X",
+          "count": 11
+        },
+        {
+          "id": "y+",
+          "label": "后表面 / +Y",
+          "count": 11
+        },
+        {
+          "id": "y-",
+          "label": "前表面 / −Y",
+          "count": 11
+        }
+      ],
+      "source_generator_match": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": "rendered-kit16-deployment-v1",
+  "directory": "ml/experiments/rendered-kit16/v1/4d534259ae4ab9e61c6c24970eca8343bc77a98ac9a2a10cd0fd89ca3e052736",
+  "manifestSHA256": "4188a6d144f8f20b8c77d03764e065c7a2c34b93abc9c73386f2b85baabc791e",
+  "physicalAuditFile": "output/rendered-kit-training/v1/ceadf090-4b73-40e3-ac89-0d53895a96f0/physical-audit.json",
+  "physicalAuditSHA256": "c4b2f6b6f276c69cb0618b8e82c3abf16ce70a8b0f0bbd40195f62da7a45f646",
+  "comparisonFile": "output/rendered-kit-model-comparison/v1/eb34d16f-fc98-44cb-a67f-e096ea142f77/summary.json",
+  "comparisonSHA256": "673a85f683cf8858ed6fc92cd47a6c9eb6a2d06ade338668a09662655d325cd8",
+  "runtimeSourcePins": {
+    "ml/rendered_kit_features_v1.py": "603556ce6ee204c60fb0d533c32b1289bf8cb017145f1504ad4e31eb08462ca6",
+    "ml/train_rendered_kit_v1.py": "a30d8b766eb3a5093cbabf428c3d4f86c41392c48543f9591e341ada773a91a7",
+    "ml/score_rendered_kit_v1.py": "d616b576290eff682e567b5a8d2f1a422ced188a28887bf60a512e6bc71920e0",
+    "ml/physical_prefix_data_v1.py": "eedd19d5a0001da2e33b993ccc5e72c76b5221c5a1f81d039a8b593e19612cc5",
+    "ml/physical_prefix_rank_v1.py": "22b23c75b33c0251e4d927a85780cb4be7a194fcb35022e6fcb5572f4469f81c",
+    "ml/controlled_prefix_rank_v2.py": "84a9951d1cbaf9b66bc4445f249115fc175e3fb8ae3b4ecc5cac7851efb5cd66",
+    "scripts/lib/rendered-kit-score-v1.mjs": "e480cf27e4dd0fa949ce92e14cdbdec6ca6323668325daf692b2ee9e89402dbc",
+    "scripts/lib/rendered-kit-deployment-v1.mjs": "668c4ec48a18aca08184dc1b8838c57c0c62cc04bbbb0930c195915825589a2a"
+  },
+  "reason": "16-body rendered stock/12-category feature adaptation; matched from-start development results, improved small internal local comparison; no global-optimality or independent-test claim"
+}

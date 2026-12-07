@@ -1,0 +1,84 @@
+{
+  "build_order": [
+    "i1",
+    "i2",
+    "i3"
+  ],
+  "connections": [],
+  "definitions": {
+    "d0": {
+      "definition_hash": "ab333d5ecf7cccbf147426a2029018aeb8242cace70bc2b1e4340c52fd85e7e1",
+      "geometry_code": "0190010100110000102911",
+      "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+    },
+    "d1": {
+      "definition_hash": "3137fdfc4465e28f5a71aa7db9fb97c01d38b55f2fe18806d2f26b4c314feee0",
+      "geometry_code": "0190010100110000103105",
+      "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+    },
+    "d2": {
+      "definition_hash": "d0abc4f4438135cc3c15e09c3e47fb0ee340a21c643628454e0f707410c9adbf",
+      "geometry_code": "0190010100110000000188",
+      "rule_pack_sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+    }
+  },
+  "instances": [
+    {
+      "assembly_instance_id": "i1",
+      "definition_ref": "d0",
+      "material_version_id": "wood-oak@1",
+      "position_m": [
+        -0.06,
+        0.0,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "assembly_instance_id": "i2",
+      "definition_ref": "d1",
+      "material_version_id": "wood-oak@1",
+      "position_m": [
+        0.0,
+        0.0,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "assembly_instance_id": "i3",
+      "definition_ref": "d2",
+      "material_version_id": "wood-oak@1",
+      "position_m": [
+        0.06,
+        0.0,
+        0.03
+      ],
+      "quaternion_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "rule_dependencies": [
+    {
+      "code": "900101",
+      "sha256": "6ebe9ad4327ddf893d9df875fe7000470a89e8f6b9092002b3d372911401b7e6"
+    }
+  ],
+  "schema_version": "wemove-structure@1",
+  "unit": "m",
+  "world_frame": "world"
+}

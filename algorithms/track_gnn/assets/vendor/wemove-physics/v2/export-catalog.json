@@ -1,0 +1,1112 @@
+{
+  "schema_version": "wemove-export-catalog@1",
+  "source_catalog_version": "wemove-model-catalog@1",
+  "models": [
+    {
+      "id": "base/base",
+      "sha256": "03751c426dd0fc7acb2ad5e1912d7fc4fdd9e7e09ea486ea414c2991d69def86",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": []
+    },
+    {
+      "id": "edited/2",
+      "sha256": "f3f78c79738086e1d6a3426479f68998f6bb98eed10c1f1d50309c5aedbf54c3",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x-:2",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/3",
+      "sha256": "e4eb9e5255cc1dd38197ed21e43c16e730713cc012388556116a989b8405cc61",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            -0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            -0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 3,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:2",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 3,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z-:1",
+          "position_m": [
+            0,
+            0,
+            -0.024
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 3,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/4",
+      "sha256": "6a1e49ffd60f357b1c5c3ff38a56a07e20c6ab66f65496b41faa780c20b63bf4",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x-:2",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/5",
+      "sha256": "4603b58cb199fb4aa09f3d611bbeb4d5bab48d88fa10c31aa13c445221351fda",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            -0.022,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/6",
+      "sha256": "8517e8b7876613fad7ed1960515ed53cb76037721044d487545d0088b39ef299",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0.022,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/7",
+      "sha256": "79d253b364b4bc675ea74993b62ee857008409a9ec243a4a92f39824af7a11ce",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            -0.022,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/8",
+      "sha256": "76aedabbdec24289d74817884aa4ee3f1a1d5ff5eff952bc28c2f387ca4bc2b3",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            -0.022,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/9",
+      "sha256": "39fecf7d213fa072a33c6efcb6ffc5e327086a8827f748a8eac83b092d20582b",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/10",
+      "sha256": "7a10d79d762990d2ef7daff72b01191ed35b56a0554ac9be3291c2ce93b447d6",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            -0.012
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:2",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 2,
+          "clearance_m": 0.01
+        }
+      ]
+    },
+    {
+      "id": "edited/11",
+      "sha256": "f65f87f335adf8ffe0999b1f89fe72e3aeca16e781172c85623b7a54d6e3fd39",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:2",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 1,
+          "clearance_m": 0.012806
+        }
+      ]
+    },
+    {
+      "id": "edited/MK",
+      "sha256": "db1e6cf937b981767e8b350353250348eb921d65544b3a89d431ce960fce464a",
+      "dimensions_m": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "source_center_mm": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "x-:1",
+          "position_m": [
+            -0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "x+:1",
+          "position_m": [
+            0.024,
+            0,
+            0.024
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y-:1",
+          "position_m": [
+            0,
+            -0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "y+:1",
+          "position_m": [
+            0,
+            0.024,
+            0.024
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "component": 1,
+          "clearance_m": 0.01
+        },
+        {
+          "id": "z+:1",
+          "position_m": [
+            0,
+            0,
+            0.024
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "component": 1,
+          "clearance_m": 0.019799
+        }
+      ]
+    }
+  ]
+}

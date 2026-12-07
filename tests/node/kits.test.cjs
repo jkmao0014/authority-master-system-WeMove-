@@ -1,0 +1,28 @@
+const test=require('node:test'),assert=require('node:assert/strict');
+const {WTrack,WSource}=require('../../packages/compiled/core.cjs');
+const copy=x=>JSON.parse(JSON.stringify(x));
+const ready=()=>WTrack.kitDefaults()[0];
+const draft=()=>{const s=WTrack.blank();s.kit=WTrack.freezeKit(ready());return s};
+const definition=id=>({kind:'catalog',model_id:id,model_sha256:WTrack.model(id).sha256});
+function add(s,id){const d=definition(id);WTrack.assertStock(s,d);const n=s.instances.length,key='i'+n;s.definitions[id]=d;s.instances.push({id:key,definition_ref:id,position_m:[n*.048,0,.024],quaternion_xyzw:[0,0,0,1]});s.build_order.push(key)}
+test('thirteen editable standard recipes do not invent packing lists',()=>{const records=WTrack.kitDefaults();const templates=records.filter(x=>x.id.startsWith('standard-kit-'));assert.equal(templates.length,13);assert.ok(templates.every(x=>x.data.capacity===16&&x.data.items.length===0));for(const k of templates)assert.throws(()=>WTrack.freezeKit(k),/KIT_INCOMPLETE/)});
+test('the populated 16-block example has counts 4,6,1,5',()=>{const k=ready();assert.deepEqual(k.data.items.map(x=>x.quantity),[4,6,1,5]);assert.equal(WTrack.kitTotal(k.data),16);assert.ok(WTrack.freezeKit(k).sha256)});
+for(const value of [-1,0,1.5,1001,NaN])test('invalid kit capacity '+value,()=>{const k=ready();k.data.capacity=value;assert.throws(()=>WTrack.validateKit(k.data),/INVALID_KIT/)});
+for(const value of [-1,0,1.5,1001,NaN])test('invalid quantity '+value,()=>{const k=ready();k.data.items[0].quantity=value;assert.throws(()=>WTrack.validateKit(k.data),/INVALID_KIT_ITEM/)});
+test('excess recipe sum is rejected',()=>{const k=ready();k.data.items[0].quantity=5;assert.throws(()=>WTrack.validateKit(k.data),/KIT_CAPACITY/)});
+test('duplicate shapes must use a single counted line',()=>{const k=ready();k.data.capacity=100;k.data.items.push(copy(k.data.items[0]));assert.throws(()=>WTrack.validateKit(k.data),/DUPLICATE_KIT_ITEM/)});
+test('recipe models have verified source hashes',()=>{const k=ready();k.data.items[0].definition.model_sha256='0'.repeat(64);assert.throws(()=>WTrack.validateKit(k.data),/HASH_MISMATCH/)});
+test('six straight pieces exhaust that shape, not the whole kit',()=>{const s=draft();for(let n=0;n<6;n++)add(s,'edited/2');const inv=WTrack.inventory(s);assert.equal(inv.remaining,10);assert.equal(inv.rows.find(r=>r.definition.model_id==='edited/2').remaining,0);assert.throws(()=>add(s,'edited/2'),/OUT_OF_STOCK/);add(s,'base/base');assert.equal(WTrack.inventory(s).used,7)});
+test('outside-kit definitions are rejected',()=>{assert.throws(()=>add(draft(),'base/half'),/OUTSIDE_KIT/)});
+test('deletion restores shape quantity and rotation consumes nothing',()=>{const s=draft();add(s,'edited/2');const first=copy(s);WTrack.rotatePlaced(s,s.instances[0],2,90);assert.equal(WTrack.inventory(s).used,1);s.instances=[];s.build_order=[];assert.equal(WTrack.inventory(s).rows[1].remaining,6);assert.equal(WTrack.inventory(first).rows[1].remaining,5)});
+test('hidden and locked blocks remain consumed',()=>{const s=draft();add(s,'edited/2');s.instances[0].hidden=true;s.instances[0].locked=true;assert.equal(WTrack.inventory(s).rows[1].remaining,5)});
+test('definitions with duplicate dictionary refs count as the same shape',()=>{const s=draft();add(s,'edited/2');s.definitions.other=copy(s.definitions['edited/2']);s.instances.push({...copy(s.instances[0]),id:'i2',definition_ref:'other'});s.build_order.push('i2');assert.equal(WTrack.inventory(s).rows[1].used,2)});
+test('import, copy and build plan validate total use',()=>{const s=draft();for(let n=0;n<6;n++)add(s,'edited/2');s.instances.push({...copy(s.instances[0]),id:'over'});s.build_order.push('over');assert.throws(()=>WTrack.validate(s),/INVENTORY_EXCEEDED/);assert.throws(()=>WTrack.buildPlan(s),/INVENTORY_EXCEEDED/)});
+test('snapshot hash detects modified quantities',()=>{const s=draft();s.kit.data.items[0].quantity=3;s.kit.data.items[1].quantity=7;assert.throws(()=>WTrack.validate(s),/KIT_HASH_MISMATCH/)});
+test('a saved scheme keeps its frozen recipe after the editable type changes',()=>{const k=ready(),s=WTrack.blank();s.kit=WTrack.freezeKit(k);add(s,'edited/2');k.version++;k.data.items[0].quantity=10;k.data.items[1].quantity=0;k.data.items.splice(1,1);assert.equal(WTrack.inventory(s).rows[1].quantity,6);assert.equal(WTrack.validate(s).kit.version,1)});
+test('types do not share consumption',()=>{const a=draft(),b=draft();add(a,'edited/2');assert.equal(WTrack.inventory(a).used,1);assert.equal(WTrack.inventory(b).used,0)});
+test('archived types cannot create new snapshots',()=>{const k=ready();k.status='archived';assert.throws(()=>WTrack.freezeKit(k),/KIT_ARCHIVED/)});
+test('16 mm is the default ball diameter',()=>{assert.equal(WTrack.blank().ball.radius_m*2000,16);for(const e of WTrack.EXAMPLES)assert.equal(WTrack.example(e.id).ball.radius_m,.008)});
+test('legacy duration settings do not survive normalization',()=>{const s=WTrack.example('flat-three');s.ball.max_seconds=999;assert.equal('max_seconds' in WTrack.validate(s).ball,false);assert.equal(s.ball.max_seconds,999)});
+test('missing physical parameters are not silently accepted',()=>{const s=WTrack.example('flat-three');delete s.ball.friction;assert.throws(()=>WTrack.validate(s),/INVALID_BALL/)});
+test('start/end opening labels are expressed in world axes',()=>{assert.equal(WTrack.directionLabel([0,0,1]),'顶部开口');assert.equal(WTrack.directionLabel([0,0,-1]),'底部开口');assert.match(WTrack.directionLabel([1,0,0]),/X/);assert.match(WTrack.directionLabel([0,-1,0]),/Y/)});
